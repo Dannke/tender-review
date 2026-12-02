@@ -1,0 +1,6 @@
+* text=auto eol=lf
+
+# The manifest checks the exact original bytes of the source responses.
+fixtures/public/aberdeen.json -text
+fixtures/public/espo.json -text
+fixtures/public/espo-notice.json -text

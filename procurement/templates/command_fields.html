@@ -1,0 +1,5 @@
+{% csrf_token %}
+<input type="hidden" name="actor" value="{{ actor }}">
+<input type="hidden" name="conditions_version" value="{{ card.current_id }}">
+<input type="hidden" name="work_version" value="{{ card.work_version }}">
+<input type="hidden" name="command_id" value="{{ command_id }}">

@@ -1,0 +1,6 @@
+Django==5.2.19
+asgiref==3.13.0
+sqlparse==0.6.1
+psycopg[binary]==3.2.12
+typing-extensions==4.16.0
+tzdata==2026.2

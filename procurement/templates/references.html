@@ -1,0 +1,3 @@
+{% for release in references %}
+  {% if release.url %}<a href="{{ release.url }}">{{ release.id }}</a>{% else %}<span class="tag training">Учебный сценарий</span> <code>{{ release.id }}</code>{% endif %}{% if not forloop.last %}, {% endif %}
+{% endfor %}

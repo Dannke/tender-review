@@ -1,0 +1,68 @@
+{% load tender_ui %}
+<div class="journal">
+  <h3>Действия команды и импорт</h3>
+  {% for row in events %}
+    {% with item=row.item data=row.item.payload %}
+    <details class="history-item" id="event-{{ item.pk }}">
+      <summary><strong>{{ row.label }}</strong><span>{{ item.actor|person }} · {{ item.at|moment }}</span></summary>
+      <div class="event-content">
+        {% if data.training %}<span class="tag training">Учебное начальное состояние</span>{% endif %}
+        {% if item.kind == "source" %}
+          {% if data.new %}<p>Получены {{ data.new|join:", " }}.</p>{% endif %}
+          {% if data.conflicts %}<p>Конфликт содержимого {{ data.conflicts|join:", " }}.</p>{% endif %}
+        {% elif item.kind == "decision" or item.kind == "questions_deadline" %}
+          <p>{{ data.reason }}.</p>
+          <dl><dt>Было</dt><dd>{{ data.old|moment }}</dd><dt>Стало</dt><dd>{{ data.new|moment }}</dd></dl>
+          {% if item.kind == "decision" %}
+            <p>{{ data.effect.message }}{% if data.effect.owner %} Ответственный — {{ data.effect.owner|person }}.{% endif %}</p>
+            {% if data.price %}<p>На момент решения {{ data.price.amount|units }} {{ data.price.currency }} до {{ data.price.valid_through|iso_day }} включительно.</p>{% endif %}
+            {% if data.review_id %}<p><a href="{% url 'card' card.pk %}?as={{ actor }}#task-price">Задача цены</a> · Пересмотр № {{ data.review_id }}</p>{% endif %}
+          {% endif %}
+        {% elif item.kind == "price" %}
+          <dl>
+            {% if data.previous %}<dt>Прежняя цена</dt><dd>{{ data.previous.amount|units }} {{ data.previous.currency }} до {{ data.previous.valid_through|iso_day }} включительно</dd>{% endif %}
+            <dt>Подтверждение</dt><dd>{{ data.price.amount|units }} {{ data.price.currency }} до {{ data.price.valid_through|iso_day }} включительно</dd>
+          </dl>
+          {% if data.review_id %}<p>Закрыт пересмотр № {{ data.review_id }}.</p>{% endif %}
+        {% elif item.kind == "submitted" %}
+          <p>Плановая подача {{ data.plan|moment }}.</p>
+        {% elif data.assessment %}
+          <p>{{ data.assessment }}.</p>
+        {% endif %}
+        {% if row.basis %}
+          <p>Редакция на момент записи {% include "references.html" with references=row.basis %}.</p>
+          <dl class="basis-fields">
+            {% for field in row.fields %}
+            <dt>{{ field.label }}</dt>
+            <dd>{{ field.value|moment }} {% if field.release %} · {% include "references.html" with references=field.release %}{% endif %}{% if field.issue %} · Требует проверки{% endif %}</dd>
+            {% endfor %}
+          </dl>
+        {% endif %}
+      </div>
+    </details>
+    {% endwith %}
+  {% endfor %}
+</div>
+<div class="journal">
+  <h3>Публикации источника</h3>
+  <ul class="release-list">
+    {% for release in releases %}
+    <li>
+      <span>{% if release.url %}<a href="{{ release.url }}">{{ release.id }}</a>{% else %}<span class="tag training">Учебный сценарий</span> <code>{{ release.id }}</code>{% endif %}</span>
+      <span>{{ release.at|moment }} · {{ release.status|default:release.kind }}</span>
+      {% if release.variant %}<a href="{% url 'release_variant' card.pk release.body_id %}">Вариант {{ release.digest }} ↗</a>{% endif %}
+      {% if release.fields %}
+      <details class="release-fields">
+        <summary>Сроки из публикации {{ release.id }}</summary>
+        <dl>
+          {% for field in release.fields %}
+            <dt>{{ field.label }}</dt>
+            <dd>{% if field.state == "value" %}{{ field.value|moment }}{% elif field.state == "invalid" %}Требует проверки. {{ field.value }}.{% else %}Источник не указал срок{% endif %}</dd>
+          {% endfor %}
+        </dl>
+      </details>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</div>

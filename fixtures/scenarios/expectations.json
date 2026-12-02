@@ -1,0 +1,11 @@
+[
+  {"id":"keep-22","current":"2026-01-22T10:00","candidate":"2026-01-22T10:00","valid_through":"2026-01-23","effect":"covered","task":null,"review":0,"notification":0},
+  {"id":"move-26","current":"2026-01-22T10:00","candidate":"2026-01-26T10:00","valid_through":"2026-01-23","effect":"review","task":"price","review":1,"notification":1},
+  {"id":"last-day-23","current":"2026-01-22T10:00","candidate":"2026-01-23T23:59","valid_through":"2026-01-23","effect":"covered","task":null,"review":0,"notification":0},
+  {"id":"after-midnight","current":"2026-01-22T10:00","candidate":"2026-01-24T00:00","valid_through":"2026-01-23","effect":"review","task":"price","review":1,"notification":1},
+  {"id":"no-price","current":null,"candidate":"2026-01-16T10:00","valid_through":null,"effect":"initial","task":"price","review":0,"notification":0},
+  {"id":"deadline","current":"2026-01-22T10:00","candidate":"2026-01-26T12:00","valid_through":"2026-01-23","effect":"outside","task":null,"review":0,"notification":0},
+  {"id":"new-confirmation","current":"2026-01-22T10:00","candidate":"2026-01-26T10:00","valid_through":"2026-01-28","effect":"covered","task":null,"review":0,"notification":0},
+  {"id":"shorter-conflict","current":"2026-01-22T10:00","candidate":"2026-01-22T10:00","valid_through":"2026-01-23","release":"shorter","effect":"outside","task":null,"review":0,"notification":0},
+  {"id":"shorter-valid","current":"2026-01-22T10:00","candidate":"2026-01-21T10:00","valid_through":"2026-01-23","release":"shorter","effect":"covered","task":null,"review":0,"notification":0}
+]

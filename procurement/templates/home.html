@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block body %}
+  <section class="welcome">
+    <div class="welcome-copy">
+      <p class="eyebrow">Рабочее место команды поставщика</p>
+      <h1>Заказчик изменил сроки. Что делать с заявкой?</h1>
+      <p>Сравните редакции извещения, проверьте дату подачи и передайте закупщику запрос, если цена на эту дату уже не действует.</p>
+      <form method="post" action="{% url 'open' 'demo' %}" data-action>
+        {% csrf_token %}
+        <button class="button primary" type="submit">Открыть демо <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="muted note">В демо используются реальные извещения ESPO и учебные данные команды.</p>
+    </div>
+    <aside class="entry">
+      <h2>Открыть закупку</h2>
+      <p>Извещения из публичного источника Find a Tender.</p>
+      <form method="post" action="{% url 'open' 'public' %}" data-action>
+        {% csrf_token %}
+        <label for="source">Ссылка Find a Tender или OCID</label>
+        <input id="source" name="source" type="text" maxlength="1024" placeholder="ocds-h6vhtk-051bce" value="{{ draft.source }}" required>
+        <button class="button secondary" type="submit">Открыть карточку <span aria-hidden="true">↗</span></button>
+      </form>
+    </aside>
+  </section>
+  <div id="response" class="banner {% if error %}error{% endif %}" role="alert" {% if not error %}hidden{% endif %} tabindex="-1">{{ error }}</div>
+  <section class="card-list" aria-labelledby="list-title">
+    <h2 id="list-title">Открытые карточки</h2>
+    {% for card in cards %}
+      <a href="{% url 'card' card.pk %}" class="card-list-item">
+        <span><strong>{{ card.current.details.title|default:card.ocid }}</strong><small>{{ card.ocid }}</small></span>
+        <span class="tag {% if card.mode == 'demo' %}training{% endif %}">{{ card.get_mode_display }}</span>
+        <span aria-hidden="true">→</span>
+      </a>
+    {% empty %}
+      <p class="empty">Список пока пуст. Откройте демо или добавьте закупку по ссылке.</p>
+    {% endfor %}
+  </section>
+{% endblock %}

@@ -1,0 +1,11 @@
+{
+  "ocid": "ocds-h6vhtk-051bce",
+  "initial_release": "084772-2025",
+  "update_release": "086076-2025",
+  "now": "2025-12-24T11:00:00Z",
+  "plan": "2026-01-22T10:00:00Z",
+  "candidate": "2026-01-26T10:00:00Z",
+  "questions_deadline": "2026-01-15T12:00:00Z",
+  "questions_sent_at": "2025-12-23T12:00:00Z",
+  "price": {"amount": "100.00", "currency": "GBP", "valid_through": "2026-01-23", "at": "2025-12-23T14:00:00Z"}
+}

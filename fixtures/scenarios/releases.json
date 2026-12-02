@@ -1,0 +1,10 @@
+{
+  "third": {
+    "ocid": "ocds-h6vhtk-051bce", "id": "training-third", "date": "2025-12-24T10:45:00Z",
+    "tag": ["tenderUpdate"], "tender": {"tenderPeriod": {"endDate": "2026-01-25T12:00:00Z"}}
+  },
+  "shorter": {
+    "ocid": "ocds-h6vhtk-051bce", "id": "training-shorter", "date": "2025-12-24T10:50:00Z",
+    "tag": ["tenderUpdate"], "tender": {"tenderPeriod": {"endDate": "2026-01-21T12:00:00Z"}}
+  }
+}

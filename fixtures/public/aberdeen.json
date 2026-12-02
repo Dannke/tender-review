@@ -1,0 +1,208 @@
+{
+    "uri": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-05f9df?limit=100&updatedTo=2026-12-02T11:14:30",
+    "version": "1.1",
+    "extensions": [
+        "https://standard.open-contracting.org/profiles/eu/latest/en/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_amendment_rationale_classifications_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_budget_breakdown_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_contract_completion_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_documentation_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_pagination_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_suitability_extension/master/extension.json",
+        "https://raw.githubusercontent.com/portaledcahn/ocds_Links_extension/main/extension.json",
+        "https://raw.githubusercontent.com/cabinetoffice/ocds_uk_extension/main/extension.json"
+    ],
+    "publishedDate": "2025-12-19T09:26:06Z",
+    "publisher": {
+        "name": "Cabinet Office",
+        "scheme": "GB-GOR",
+        "uid": "D2",
+        "uri": "https://www.gov.uk/government/organisations/cabinet-office"
+    },
+    "license": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "publicationPolicy": "https://www.gov.uk/government/publications/open-contracting",
+    "releases": [
+        {
+            "ocid": "ocds-h6vhtk-05f9df",
+            "id": "084700-2025",
+            "date": "2025-12-19T09:26:06Z",
+            "tag": [
+                "tender"
+            ],
+            "description": "The buyer is using PCS-Tender to conduct this ITT exercise. The Project code is 30830. For more information see: http://www.publiccontractsscotland.gov.uk/info/InfoCentre.aspx?ID=2343\n(SC Ref:819101)",
+            "initiationType": "tender",
+            "tender": {
+                "id": "AU25/18",
+                "legalBasis": {
+                    "id": "32014L0024",
+                    "scheme": "CELEX"
+                },
+                "title": "Aberdeen Geothermal Feasibility Project - University of Aberdeen",
+                "status": "active",
+                "classification": {
+                    "scheme": "CPV",
+                    "id": "76300000",
+                    "description": "Drilling services"
+                },
+                "mainProcurementCategory": "services",
+                "description": "This Invitation to Tender (ITT) invites qualified contractors to provide services for the technical project management, drilling, logging, fibre‑optic instrumentation, and optional testing of a geothermal research borehole (>500-1000 m) at the University of Aberdeen campus as part of the Aberdeen Geothermal Feasibility Pilot (AGFP).\nThe aim of this project is to safely drill and complete a deep borehole on the University of Aberdeen campus to a minimum depth of 500 m, and to extend as deep as safely achievable within site and budget constraints, with the option of a second shallow monitoring well. The borehole(s) will provide a long-term research platform for geothermal, geological, petrophysical, hydrological, and geophysical investigations. The deep borehole will be equipped with a Distributed Temperature Sensing (DTS) and Distributed Acoustic Sensing (DAS) systems and a mechanism for groundwater sampling, flow and recharge testing, allowing long-term monitoring and characterisation of subsurface thermal, geophysical and hydrological behaviour.",
+                "lots": [
+                    {
+                        "id": "1",
+                        "description": "This Invitation to Tender (ITT) invites qualified contractors to provide services for the technical project management, drilling, logging, fibre‑optic instrumentation, and optional testing of a geothermal research borehole (>500-1000 m) at the University of Aberdeen campus as part of the Aberdeen Geothermal Feasibility Pilot (AGFP).\nThe aim of this project is to safely drill and complete a deep borehole on the University of Aberdeen campus to a minimum depth of 500 m, and to extend as deep as safely achievable within site and budget constraints, with the option of a second shallow monitoring well. The borehole(s) will provide a long-term research platform for geothermal, geological, petrophysical, hydrological, and geophysical investigations. The deep borehole will be equipped with a Distributed Temperature Sensing (DTS) and Distributed Acoustic Sensing (DAS) systems and a mechanism for groundwater sampling, flow and recharge testing, allowing long-term monitoring and characterisation of subsurface thermal, geophysical and hydrological behaviour.",
+                        "awardCriteria": {
+                            "criteria": [
+                                {
+                                    "name": "Technical",
+                                    "type": "quality",
+                                    "description": "90"
+                                },
+                                {
+                                    "type": "price",
+                                    "description": "10"
+                                }
+                            ]
+                        },
+                        "value": {
+                            "amount": 400000,
+                            "currency": "GBP"
+                        },
+                        "contractPeriod": {
+                            "durationInDays": 120
+                        },
+                        "hasRenewal": false,
+                        "submissionTerms": {
+                            "variantPolicy": "notAllowed"
+                        },
+                        "hasOptions": false,
+                        "status": "active"
+                    }
+                ],
+                "items": [
+                    {
+                        "id": "1",
+                        "additionalClassifications": [
+                            {
+                                "scheme": "CPV",
+                                "id": "76300000",
+                                "description": "Drilling services"
+                            }
+                        ],
+                        "deliveryAddresses": [
+                            {
+                                "region": "UKM50"
+                            }
+                        ],
+                        "relatedLot": "1"
+                    }
+                ],
+                "submissionMethod": [
+                    "electronicSubmission"
+                ],
+                "submissionMethodDetails": "https://www.publictendersscotland.publiccontractsscotland.gov.uk/esop/pts-host/public/pts/web/login.html",
+                "documents": [
+                    {
+                        "documentType": "economicSelectionCriteria",
+                        "id": "economic"
+                    },
+                    {
+                        "documentType": "technicalSelectionCriteria",
+                        "id": "technical"
+                    }
+                ],
+                "procurementMethod": "open",
+                "procurementMethodDetails": "Open procedure",
+                "coveredBy": [
+                    "GPA"
+                ],
+                "tenderPeriod": {
+                    "endDate": "2026-01-19T12:00:00Z"
+                },
+                "submissionTerms": {
+                    "languages": [
+                        "en"
+                    ],
+                    "bidValidityPeriod": {
+                        "durationInDays": 90
+                    }
+                },
+                "awardPeriod": {
+                    "startDate": "2026-01-19T12:00:00Z"
+                },
+                "bidOpening": {
+                    "date": "2026-01-19T12:00:00Z"
+                },
+                "hasRecurrence": false,
+                "contractTerms": {
+                    "hasElectronicOrdering": true,
+                    "electronicInvoicingPolicy": "allowed",
+                    "hasElectronicPayment": true
+                }
+            },
+            "parties": [
+                {
+                    "name": "University of Aberdeen",
+                    "id": "GB-FTS-5545",
+                    "identifier": {
+                        "legalName": "University of Aberdeen"
+                    },
+                    "address": {
+                        "streetAddress": "University Office, King's College",
+                        "locality": "Aberdeen",
+                        "region": "UKM50",
+                        "postalCode": "AB24 3FX",
+                        "countryName": "United Kingdom"
+                    },
+                    "contactPoint": {
+                        "email": "e-sourcing@abdn.ac.uk",
+                        "url": "https://www.publictendersscotland.publiccontractsscotland.gov.uk/esop/pts-host/public/pts/web/login.html"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "url": "http://www.abdn.ac.uk/procurement",
+                        "buyerProfile": "https://www.publiccontractsscotland.gov.uk/search/Search_AuthProfile.aspx?ID=AA00102",
+                        "classifications": [
+                            {
+                                "scheme": "TED_CA_TYPE",
+                                "id": "BODY_PUBLIC",
+                                "description": "Body governed by public law"
+                            },
+                            {
+                                "scheme": "COFOG",
+                                "id": "09",
+                                "description": "Education"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "Aberdeen Sheriff Court",
+                    "id": "GB-FTS-5546",
+                    "identifier": {
+                        "legalName": "Aberdeen Sheriff Court"
+                    },
+                    "address": {
+                        "locality": "Aberdeen",
+                        "countryName": "United Kingdom"
+                    },
+                    "roles": [
+                        "reviewBody"
+                    ]
+                }
+            ],
+            "buyer": {
+                "id": "GB-FTS-5545",
+                "name": "University of Aberdeen"
+            },
+            "links": [
+                {
+                    "rel": "canonical",
+                    "href": "https://api.publiccontractsscotland.gov.uk/v1/Notice?id=ocds-r6ebe6-0000819101"
+                }
+            ],
+            "language": "en"
+        }
+    ]
+}

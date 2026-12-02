@@ -1,0 +1,67 @@
+{
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Published by the Cabinet Office via Find a Tender.",
+  "files": [
+    {
+      "file": "espo.json",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-051bce",
+      "package_uri": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-051bce?limit=100&updatedTo=2026-12-02T11:12:13",
+      "retrieved_at": "2026-12-02T11:12:11Z",
+      "sha256": "35b006da2f6cc9669d25b80c6b76f59941739e3d1e9274cb693b196c4e7ce66a",
+      "ocid": "ocds-h6vhtk-051bce",
+      "release_ids": [
+        "034980-2026",
+        "023737-2026",
+        "086076-2025",
+        "084772-2025",
+        "045059-2025",
+        "024230-2025"
+      ],
+      "publisher": {
+        "name": "Cabinet Office",
+        "scheme": "GB-GOR",
+        "uid": "D2",
+        "uri": "https://www.gov.uk/government/organisations/cabinet-office"
+      },
+      "license": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "publication_policy": "https://www.gov.uk/government/publications/open-contracting"
+    },
+    {
+      "file": "espo-notice.json",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/084772-2025",
+      "package_uri": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/084772-2025?limit=100&updatedTo=2026-12-02T11:12:36",
+      "retrieved_at": "2026-12-02T11:12:34Z",
+      "sha256": "345677e36982d2b5ee8753f82f4caed187344e011a4455a4d2b11b0ab7db47f3",
+      "ocid": "ocds-h6vhtk-051bce",
+      "release_ids": [
+        "084772-2025"
+      ],
+      "publisher": {
+        "name": "Cabinet Office",
+        "scheme": "GB-GOR",
+        "uid": "D2",
+        "uri": "https://www.gov.uk/government/organisations/cabinet-office"
+      },
+      "license": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "publication_policy": "https://www.gov.uk/government/publications/open-contracting"
+    },
+    {
+      "file": "aberdeen.json",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-05f9df",
+      "package_uri": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-05f9df?limit=100&updatedTo=2026-12-02T11:14:30",
+      "retrieved_at": "2026-12-02T11:14:27Z",
+      "sha256": "f24b137bee9373dd7659c4aca09b0df97e7e46f9cd4dffe86e597e3e65268c2b",
+      "ocid": "ocds-h6vhtk-05f9df",
+      "release_ids": [
+        "084700-2025"
+      ],
+      "publisher": {
+        "name": "Cabinet Office",
+        "scheme": "GB-GOR",
+        "uid": "D2",
+        "uri": "https://www.gov.uk/government/organisations/cabinet-office"
+      },
+      "license": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "publication_policy": "https://www.gov.uk/government/publications/open-contracting"
+    }
+  ]
+}

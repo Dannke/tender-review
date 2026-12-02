@@ -1,0 +1,85 @@
+{% load tender_ui %}
+<section class="panel tasks" id="tasks" aria-labelledby="tasks-title">
+  <div class="panel-heading"><h2 id="tasks-title">Задачи команды</h2><span class="muted">4 задачи</span></div>
+  {% if notifications %}
+  <div class="notifications{% if open_notifications %} pending{% endif %}">
+    {% for row in notifications %}
+      <details {% if actor == row.notification.recipient and not row.review.closed_at %}open{% endif %}>
+        <summary>{% if row.review.closed_at %}Пересмотр закрыт{% else %}Илья · новая дата подачи{% endif %}</summary>
+        <p>{{ row.effect.message }} План {{ row.new_plan|moment }}.</p>
+        <p>Основание {% include "references.html" with references=row.basis %}.</p>
+        {% if row.review.closed_at %}<p>{% if row.review.close_reason == "plan" %}Изменился план.{% else %}Цена переподтверждена.{% endif %}</p>{% endif %}
+        <a href="#task-price">Открыть задачу цены →</a>
+      </details>
+    {% endfor %}
+  </div>
+  {% endif %}
+  {% for row in task_rows %}
+  <article class="task" id="task-{{ row.kind }}" tabindex="-1">
+    <div class="task-icon {% if row.task.status == 'done' or row.task.status == 'confirmed' %}done{% elif row.task.status == 'review' %}alert{% endif %}" aria-hidden="true">{% if row.task.status == 'done' or row.task.status == 'confirmed' %}✓{% elif row.task.status == 'review' %}!{% else %}○{% endif %}</div>
+    <div class="task-copy">
+      <h3>{{ row.label }}</h3>
+      <p class="task-meta">{{ row.person }} · {{ row.role }}</p>
+      <p class="task-state {{ row.task.status }}">
+        {% if row.task.status == "confirmed" %}Подтверждена{% elif row.task.status == "review" %}Требует перепроверки
+        {% elif row.task.status == "done" %}{% if row.kind == "questions" %}Отправлены{% elif row.kind == "kit" %}Комплект проверен{% else %}Подана{% endif %}
+        {% elif row.kind == "price" %}Ожидает подтверждения{% else %}Открыта{% endif %}
+        {% if row.task.completed_at %} · {{ row.task.completed_by|person }}, {{ row.task.completed_at|moment }}{% endif %}
+      </p>
+      {% if row.deadline %}<p class="task-time">{% if row.kind == "questions" %}Внутренний срок{% else %}Ориентир{% endif %} {{ row.deadline|moment }}</p>{% endif %}
+      {% if row.kind == "questions" %}
+        {% if card.current.official_questions_deadline %}<p class="task-time">Внешний срок {{ card.current.official_questions_deadline|moment }}</p>{% else %}<p class="task-time">Источник не указал срок вопросов.</p>{% endif %}
+        {% if row.task.status == "open" and row.deadline and card.current.official_questions_deadline and row.deadline >= card.current.official_questions_deadline %}
+          <p class="warning-text">Внутренний срок достигает или превышает внешний предел.</p>
+        {% endif %}
+      {% elif row.kind == "submission" and card.current.official_submission_deadline %}
+        <p class="task-time">Внешний срок {{ card.current.official_submission_deadline|moment }}</p>
+      {% endif %}
+      {% if row.kind == "price" %}
+        {% if price %}<p class="task-time">{{ price.amount|units }} {{ price.currency }} · до {{ price.price_valid_through|date:"d.m.Y" }}</p>{% endif %}
+        {% if not read_only and actor == "ilya" %}
+          <form method="post" action="{% url 'action' card.pk 'price' %}" class="task-form" data-action>
+            {% include "command_fields.html" with command_id=row.command_id %}
+            <input type="hidden" name="currency" value="GBP">
+            <div class="task-fields">
+              <label for="amount">Цена за единицу, GBP<input id="amount" name="amount" inputmode="decimal" value="{% if draft.amount %}{{ draft.amount }}{% elif price %}{{ price.amount|units }}{% endif %}" required></label>
+              <label for="valid_through">Действует по<input id="valid_through" name="valid_through" type="date" value="{{ draft.valid_through|default:'' }}" required></label>
+            </div>
+            <button type="submit" class="button primary">Подтвердить цену</button>
+          </form>
+        {% endif %}
+      {% elif row.kind == "questions" and row.task.status == "open" and actor == "anna" and not read_only %}
+        {% if card.current.official_questions_deadline and not questions_disputed and not questions_passed %}
+          <details class="task-details">
+            <summary>Изменить внутренний срок</summary>
+            <form method="post" action="{% url 'action' card.pk 'questions-deadline' %}" class="task-form" data-action>
+              {% include "command_fields.html" with command_id=row.deadline_command_id %}
+              <label>Внутренний срок вопросов
+                <input id="questions_deadline" type="text" name="questions_deadline" placeholder="ГГГГ-ММ-ДДTЧЧ:ММ" value="{{ draft.questions_deadline|default:questions_default }}" required>
+              </label>
+              <label>Основание
+                <select id="reason" name="reason"><option value="specialist">Решение специалиста</option><option value="new_deadline">Новый срок вопросов</option></select>
+              </label>
+              <button class="button secondary" type="submit">Сохранить срок</button>
+            </form>
+          </details>
+        {% endif %}
+      {% endif %}
+      {% if not read_only and actor == row.task.owner and row.task.status == "open" and row.kind != "price" %}
+      <form method="post" action="{% url 'action' card.pk 'complete' %}" class="task-form" data-action>
+        {% include "command_fields.html" with command_id=row.command_id %}
+        <input type="hidden" name="task" value="{{ row.kind }}">
+        {% if row.kind == "questions" %}
+          <button type="submit" class="button quiet" {% if questions_disputed or questions_passed %}disabled{% endif %}>Отметить отправку</button>
+        {% elif row.kind == "kit" %}
+          <button type="submit" class="button secondary">Комплект готов</button>
+        {% else %}
+          {% if submission_reasons %}<ul class="reasons">{% for reason in submission_reasons %}<li>{{ reason }}</li>{% endfor %}</ul>{% endif %}
+          <button type="submit" class="button secondary" {% if submission_reasons %}disabled{% endif %}>Отметить «Подана»</button>
+        {% endif %}
+      </form>
+      {% endif %}
+    </div>
+  </article>
+  {% endfor %}
+</section>

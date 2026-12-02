@@ -1,0 +1,50 @@
+{% load tender_ui %}
+<section id="planner" class="panel planner" aria-labelledby="planner-title" data-preview-url="{% url 'preview' card.pk %}">
+  <div class="panel-heading"><h2 id="planner-title">Решение по плану</h2>{% if not read_only %}<span class="muted">Europe/London</span>{% endif %}</div>
+  <div class="alternatives">
+    <div class="alternative">
+      <span class="alternative-label">Действующий план</span>
+      <strong class="plan-date">{% if card.planned_submission_at %}{{ card.planned_submission_at|moment }}{% else %}План не задан{% endif %}</strong>
+      {% if not read_only %}<p class="plan-note {% if keep.code == 'review' or not keep.allowed and card.planned_submission_at %}warning-text{% endif %}">{{ keep.message }}</p>{% endif %}
+      {% if actor == "anna" and keep.allowed and not plan_blocked %}
+      <form class="keep-form" action="{% url 'action' card.pk 'decision' %}" method="post" data-action>
+        {% include "command_fields.html" with command_id=keep_command %}
+        <input type="hidden" name="kind" value="keep">
+        <button class="button secondary" type="submit">Оставить план</button>
+      </form>
+      {% endif %}
+    </div>
+    {% if not read_only %}
+    <div class="alternative proposal">
+      <span class="alternative-label">{% if card.planned_submission_at %}Другой вариант{% else %}Плановая подача{% endif %}</span>
+      {% if actor == "anna" and not plan_blocked %}
+      <form id="plan-form" action="{% url 'action' card.pk 'decision' %}" method="post" data-action>
+        {% include "command_fields.html" with command_id=plan_command %}
+        <input type="hidden" name="kind" value="move">
+        <label class="sr-only" for="candidate">Предлагаемая дата подачи</label>
+        <input id="candidate" name="candidate" type="datetime-local" value="{{ draft.candidate|default:candidate_default }}" aria-describedby="plan-effect" required>
+        <label class="offset" id="offset-label" hidden>Смещение для повторившегося часа
+          <select id="candidate-offset">
+            <option value="">Выберите смещение</option><option>+01:00</option><option>+00:00</option>
+          </select>
+        </label>
+        <p id="plan-effect" class="plan-effect" role="status">Выберите дату для расчёта.</p>
+        <button class="button primary" type="submit" {% if not draft.candidate %}disabled{% endif %}>{% if card.planned_submission_at %}Согласовать перенос{% else %}Согласовать план{% endif %}</button>
+        <button class="button secondary" id="refresh-preview" type="button" {% if error_code != 'stale' %}hidden{% endif %}>Обновить расчёт</button>
+        <noscript><p>Для интерактивного предпросмотра включите JavaScript.</p></noscript>
+      </form>
+      {% elif plan_blocked %}
+      <p>{{ keep.message }}</p>
+      {% else %}
+      <p>Дату подачи согласует Анна.</p>
+      {% endif %}
+    </div>
+    {% endif %}
+  </div>
+  <div class="price-strip">
+    <span>Закупочная цена</span>
+    {% if price %}<strong>{{ price.amount|units }} {{ price.currency }}</strong><span>до {{ price.price_valid_through|date:"d.m.Y" }} включительно</span>{% else %}<strong>Цена не подтверждена</strong>{% endif %}
+    {% if price and not card.planned_submission_at %}<small>Действие цены будет проверено после выбора даты.</small>{% endif %}
+  </div>
+  {% if read_only %}<p class="read-only">История и задачи доступны для просмотра{% if submitted %}. Подачу отметила Анна{% endif %}.</p>{% endif %}
+</section>

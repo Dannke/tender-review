@@ -1,0 +1,19 @@
+[
+  {
+    "file": "espo",
+    "ocid": "ocds-h6vhtk-051bce",
+    "checked_on": "2026-12-02",
+    "releases": [
+      {"id":"084772-2025","submission":"2026-01-22T12:00:00+00:00","questions":"2026-01-15T17:00:00+00:00","notice":"https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=DEC573422"},
+      {"id":"086076-2025","submission":"2026-01-26T12:00:00+00:00","questions":"2026-01-19T17:00:00+00:00","notice":"https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=DEC574716"}
+    ]
+  },
+  {
+    "file": "aberdeen",
+    "ocid": "ocds-h6vhtk-05f9df",
+    "checked_on": "2026-12-02",
+    "releases": [
+      {"id":"084700-2025","submission":"2026-01-19T12:00:00+00:00","questions":null,"notice":"https://www.find-tender.service.gov.uk/Notice/084700-2025/PDF"}
+    ]
+  }
+]

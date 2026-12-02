@@ -1,0 +1,5 @@
+.venv/
+.runtime/
+.git/
+__pycache__/
+test-results/

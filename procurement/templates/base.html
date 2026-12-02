@@ -1,0 +1,25 @@
+{% load static %}
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Перепроверка заявки{% endblock %}</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="{% static 'tender.css' %}">
+  <script defer src="{% static 'tender.js' %}"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="{% url 'home' %}"><span class="mark" aria-hidden="true"></span>Перепроверка заявки</a>
+      {% block top %}{% endblock %}
+    </div>
+  </header>
+  <main id="main" class="shell">
+    {% block body %}{% endblock %}
+  </main>
+  <footer class="footer">Данные закупок предоставлены Find a Tender · <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a></footer>
+</body>
+</html>

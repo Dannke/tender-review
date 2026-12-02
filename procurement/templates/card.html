@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% load tender_ui %}
+{% block title %}{{ card.current.details.title|default:card.ocid }} · Перепроверка заявки{% endblock %}
+{% block top %}
+  <form method="get" class="role-control" aria-label="Выбор учебного участника">
+    <label for="acting">Действую как</label>
+    <select name="as" id="acting" data-role>
+      {% for key, participant in actors.items %}
+      <option value="{{ key }}" {% if key == actor %}selected{% endif %}>{{ participant.0 }} · {{ participant.1 }}</option>
+      {% endfor %}
+    </select>
+    <noscript><button class="button secondary">Сменить</button></noscript>
+  </form>
+{% endblock %}
+{% block body %}
+<nav class="crumb" aria-label="Раздел"><a href="{% url 'home' %}">← Все карточки</a><a href="#history">История ↓</a></nav>
+<section class="card-intro">
+  <div class="card-flags">
+    <span class="tag {% if card.mode == 'demo' %}training{% endif %}">{{ card.get_mode_display }}</span>
+    {% if card.current.details.number %}<span class="reference">№ {{ card.current.details.number }}</span>{% endif %}
+    {% if submitted %}<span class="tag success">Подана · отметка команды</span>{% endif %}
+    {% if expired %}<span class="tag">Архив · официальный срок истёк</span>{% endif %}
+    {% if outcome %}<span class="tag">{{ outcome }}</span>{% endif %}
+  </div>
+  <h1>{{ card.current.details.title|default:card.ocid }}</h1>
+  <div class="intro-footer">
+    <div class="source-meta">
+      {% for release in releases_current %}
+        <span class="source-meta-item">Редакция {% if release.url %}<a href="{{ release.url }}">{{ release.id }}</a>{% else %}<span class="tag training">Учебный сценарий</span> <code>{{ release.id }}</code>{% endif %} · {{ release.at|moment }}</span>
+      {% endfor %}
+      {% if outcome_release.url %}<span class="source-meta-item">Итог <a href="{{ outcome_release.url }}">{{ outcome_release.id }}</a></span>{% endif %}
+      <span class="source-meta-item">Проверка {% if card.checked_at %}{{ card.checked_at|moment }}{% else %}ещё не проводилась{% endif %}</span>
+      {% if card.mode == "demo" %}<span class="source-meta-item clock">Учебное время {{ now|moment }}</span>{% endif %}
+    </div>
+    {% if actor == "anna" %}
+      <form method="post" action="{% url 'action' card.pk 'update' %}" data-action>
+        {% csrf_token %}<input type="hidden" name="actor" value="{{ actor }}">
+        <button class="button primary" type="submit"><span aria-hidden="true">↻</span> {% if card.mode == 'demo' %}Получить новую редакцию{% else %}Проверить обновления{% endif %}</button>
+      </form>
+    {% endif %}
+  </div>
+</section>
+<div id="response" class="banner {% if error %}error{% elif success %}ok{% endif %}" role="alert" {% if not error and not success %}hidden{% endif %} tabindex="-1">{% if error %}{{ error }}{% else %}{{ success }}{% endif %}</div>
+{% include "changes.html" %}
+<div class="work-grid">
+  {% include "planner.html" %}
+  {% include "tasks.html" %}
+</div>
+<section id="history" class="history-section" aria-labelledby="history-title">
+  <div class="panel-heading"><h2 id="history-title">История карточки</h2><a href="{% url 'history' card.pk %}?as={{ actor }}">Открыть отдельно ↗</a></div>
+  {% include "history_items.html" %}
+</section>
+{% endblock %}

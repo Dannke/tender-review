@@ -1,0 +1,2312 @@
+{
+    "uri": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-051bce?limit=100&updatedTo=2026-12-02T11:12:13",
+    "version": "1.1",
+    "extensions": [
+        "https://standard.open-contracting.org/profiles/eu/latest/en/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_amendment_rationale_classifications_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_budget_breakdown_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_contract_completion_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_documentation_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_pagination_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_suitability_extension/master/extension.json",
+        "https://raw.githubusercontent.com/portaledcahn/ocds_Links_extension/main/extension.json",
+        "https://raw.githubusercontent.com/cabinetoffice/ocds_uk_extension/main/extension.json"
+    ],
+    "publishedDate": "2026-04-17T09:35:11+01:00",
+    "publisher": {
+        "name": "Cabinet Office",
+        "scheme": "GB-GOR",
+        "uid": "D2",
+        "uri": "https://www.gov.uk/government/organisations/cabinet-office"
+    },
+    "license": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "publicationPolicy": "https://www.gov.uk/government/publications/open-contracting",
+    "releases": [
+        {
+            "id": "034980-2026",
+            "tag": [
+                "award",
+                "contract"
+            ],
+            "date": "2026-04-17T09:35:11+01:00",
+            "initiationType": "tender",
+            "ocid": "ocds-h6vhtk-051bce",
+            "parties": [
+                {
+                    "name": "Leicestershire County Council, trading as ESPO",
+                    "id": "GB-PPON-PYDD-1122-TCVN",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PYDD-1122-TCVN"
+                    },
+                    "address": {
+                        "streetAddress": "Barnsdale Way, Grove Park, Enderby",
+                        "locality": "Leicester",
+                        "postalCode": "LE19 1ES",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKF22"
+                    },
+                    "contactPoint": {
+                        "name": "Place and Environment Procurement Team",
+                        "email": "tenders@espo.org"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "url": "https://www.espo.org/",
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthoritySubCentralGovernment",
+                                "description": "Public authority - sub-central government"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "ALLIANCE DISPOSABLES LIMITED",
+                    "id": "GB-COH-03747333",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "03747333"
+                    },
+                    "address": {
+                        "streetAddress": "Alliance House, Marshfield Bank",
+                        "locality": "Crewe",
+                        "postalCode": "CW2 8UY",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKD62"
+                    },
+                    "contactPoint": {
+                        "email": "publicsector@alliancenational.co.uk"
+                    },
+                    "roles": [
+                        "supplier"
+                    ],
+                    "details": {
+                        "scale": "large",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    }
+                },
+                {
+                    "name": "AUK SUPPLIES LIMITED (t/a AUK Hygiene)",
+                    "id": "GB-COH-05111595",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "05111595"
+                    },
+                    "address": {
+                        "streetAddress": "7 Cavalier Road, Heathfield",
+                        "locality": "Newton Abbot",
+                        "postalCode": "TQ12 6TQ",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKK43"
+                    },
+                    "contactPoint": {
+                        "email": "matt.besley@aukhygiene.com"
+                    },
+                    "roles": [
+                        "supplier"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    }
+                },
+                {
+                    "name": "BUNZL UK LIMITED (t/a Bunzl Cleaning & Hygiene Supplies)",
+                    "id": "GB-COH-02902454",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "02902454"
+                    },
+                    "address": {
+                        "streetAddress": "York House, 45 Seymour Street",
+                        "locality": "London",
+                        "postalCode": "W1H 7JT",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKI32"
+                    },
+                    "contactPoint": {
+                        "email": "tendersteam@bunzlchs.co.uk"
+                    },
+                    "roles": [
+                        "supplier"
+                    ],
+                    "details": {
+                        "scale": "large",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    }
+                },
+                {
+                    "name": "ENVIROCLEAN GLOBAL LTD",
+                    "id": "GB-COH-SC609092",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "SC609092"
+                    },
+                    "address": {
+                        "streetAddress": "Inchyra Road",
+                        "locality": "Grangemouth",
+                        "postalCode": "FK3 9XB",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKM76"
+                    },
+                    "contactPoint": {
+                        "email": "sales@envirocleanglobal.com"
+                    },
+                    "roles": [
+                        "supplier"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    }
+                },
+                {
+                    "name": "KNIGHTON JANITORIAL LIMITED",
+                    "id": "GB-COH-10481291",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "10481291"
+                    },
+                    "address": {
+                        "streetAddress": "Unit 18 Willow Road, Trent Lane Industrial Estate",
+                        "locality": "Derby",
+                        "postalCode": "DE74 2NP",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKF22"
+                    },
+                    "contactPoint": {
+                        "email": "sales@knightonjanitorial.com"
+                    },
+                    "roles": [
+                        "supplier"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    }
+                },
+                {
+                    "name": "LYRECO UK LIMITED",
+                    "id": "GB-COH-00442696",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "00442696"
+                    },
+                    "address": {
+                        "streetAddress": "Deer Park Court, Donnington Wood",
+                        "locality": "Telford",
+                        "postalCode": "TF2 7NB",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKG21"
+                    },
+                    "contactPoint": {
+                        "email": "ccs.framework@lyreco.com"
+                    },
+                    "roles": [
+                        "supplier"
+                    ],
+                    "details": {
+                        "scale": "large",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    }
+                },
+                {
+                    "name": "NOBISCO LIMITED",
+                    "id": "GB-COH-01945617",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "01945617"
+                    },
+                    "address": {
+                        "streetAddress": "20 Gavin Way, Nexus Point, Holford Broadlands",
+                        "locality": "Birmingham",
+                        "postalCode": "B6 7AF",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKG31"
+                    },
+                    "contactPoint": {
+                        "email": "sales@nobisco.co.uk"
+                    },
+                    "roles": [
+                        "supplier"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    }
+                },
+                {
+                    "name": "SMI INT GROUP LIMITED",
+                    "id": "GB-COH-07644080",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "07644080"
+                    },
+                    "address": {
+                        "streetAddress": "Vision House, Bedford Road",
+                        "locality": "Petersfield",
+                        "postalCode": "GU32 3QB",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKJ36"
+                    },
+                    "contactPoint": {
+                        "email": "tenders@smigroupuk.com"
+                    },
+                    "roles": [
+                        "supplier"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-PPON-PYDD-1122-TCVN",
+                "name": "Leicestershire County Council, trading as ESPO"
+            },
+            "tender": {
+                "id": "777_26",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "777_26 Cleaning Materials and Janitorial Supplies",
+                "description": "An ESPO national framework for the supply & direct delivery of cleaning materials and janitorial supplies to eligible customers, specifically those with bulk supply requirements.\nThe Framework is NOT divided into lots.\nFor any additional details please also refer to https://www.espo.org/cleaning-materials-janitorial-supplies-777-26.html",
+                "status": "complete",
+                "procurementMethod": "open",
+                "procurementMethodDetails": "Open procedure",
+                "coveredBy": [
+                    "GPA"
+                ],
+                "participationFees": [
+                    {
+                        "type": [
+                            "win"
+                        ],
+                        "relativeValue": {
+                            "proportion": 0.01,
+                            "monetaryValue": "award"
+                        },
+                        "description": "As a public body, ESPO have a statutory obligation to recover the costs incurred in the management of this Framework. This obligation is met by means of a Framework Fee which will be payable by the Suppliers to ESPO based on the total turnover of business conducted by them under the Framework.\nThe value of the framework fee shall be calculated as a percentage of the total value of business conducted by the supplier under the framework. Framework fee payments will be plus VAT at the prevailing rate.",
+                        "id": "ocds-h6vhtk-051bce"
+                    }
+                ],
+                "techniques": {
+                    "hasFrameworkAgreement": true,
+                    "frameworkAgreement": {
+                        "method": "withAndWithoutReopeningCompetition",
+                        "type": "open",
+                        "buyerCategories": "As a Centralised procurement authority as defined in the Procurement Act 2023, the Framework is open for use by Public Bodies (defined at https://www.espo.org/amfile/file/download/file/9608/) that also fall into one of the following classifications of user throughout all administrative regions of the UK: Local Authorities; Educational Establishments (including Academies); Central Government Departments and Agencies; Police, Fire & Rescue and Coastguard Emergency Services; NHS and HSC Bodies, including Ambulance Services; Registered Charities; Registered Social Landlords; The Corporate Office of the House of Lords, The Corporate Officer of the House of Commons; or any public body established by or under the Scotland Act 1998 or any Act of the Scottish Parliament. Details on general classification of end user establishments and geographical areas are available at: https://www.espo.org/legal.",
+                        "description": "It should be noted that the Framework could be used in a number of ways where cleaning materials and janitorial supplies are required. For example, Customers may want Goods and/or Services for one site, or multiple sites. Customers wishing to buy Goods and/or Services via the Framework will do so in the following way(s) in accordance with section 45 of the Procurement Act 2023 (and any subsequent amendment or re-enactment thereof):\nCall-off without competition\n'Calling-off' Goods and/or Services from a supplier identified who is a) included in the framework, b) suitable for meeting the customer's specific needs, c) within the geographical region of the Customer, and d) identified as offering the most advantageous solution to the Customer’s requirements, based on Framework pricing, the Goods and/or Services available and any additional benefits offered by each Supplier, as were sought during the Tender process.\nCall-off with competition (Further Competitive Selection Process)\nCalling-off' by conducting a further competitive selection process amongst those Suppliers identified in the Framework as being able to provide the required Goods/Services. This means that not all competitive selection processes will necessarily include all the Suppliers – a Customer will only invite those Suppliers that are included in the Framework for the particular type and location of Contract required. Customers will assess the Suppliers as set out in the terms and conditions of the Framework.\nPlease note that once this Framework is established, the right is reserved by the Customer when running a further competitive selection process, to invite the Suppliers to participate in an eAuction.\nAll Goods and/or Services provided under the Framework will be provided and delivered directly to the Customers, in accordance with instructions given to the Supplier at the time of placing the order. Liability for payment of the Supplier’s invoices will rest solely with the Customer, as appropriate in each case.",
+                        "buyerLocationRestrictions": [
+                            {
+                                "gazetteer": {
+                                    "scheme": "GB-ITL",
+                                    "identifiers": [
+                                        "UK"
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                "lots": [
+                    {
+                        "id": "1",
+                        "status": "complete"
+                    }
+                ],
+                "documents": [
+                    {
+                        "id": "conflictOfInterest",
+                        "documentType": "conflictOfInterest",
+                        "description": "Not published"
+                    }
+                ]
+            },
+            "awards": [
+                {
+                    "id": "1",
+                    "status": "active",
+                    "mainProcurementCategory": "goods",
+                    "suppliers": [
+                        {
+                            "id": "GB-COH-03747333",
+                            "name": "ALLIANCE DISPOSABLES LIMITED"
+                        },
+                        {
+                            "id": "GB-COH-05111595",
+                            "name": "AUK SUPPLIES LIMITED (t/a AUK Hygiene)"
+                        },
+                        {
+                            "id": "GB-COH-02902454",
+                            "name": "BUNZL UK LIMITED (t/a Bunzl Cleaning & Hygiene Supplies)"
+                        },
+                        {
+                            "id": "GB-COH-SC609092",
+                            "name": "ENVIROCLEAN GLOBAL LTD"
+                        },
+                        {
+                            "id": "GB-COH-10481291",
+                            "name": "KNIGHTON JANITORIAL LIMITED"
+                        },
+                        {
+                            "id": "GB-COH-00442696",
+                            "name": "LYRECO UK LIMITED"
+                        },
+                        {
+                            "id": "GB-COH-01945617",
+                            "name": "NOBISCO LIMITED"
+                        },
+                        {
+                            "id": "GB-COH-07644080",
+                            "name": "SMI INT GROUP LIMITED"
+                        }
+                    ],
+                    "items": [
+                        {
+                            "id": "1",
+                            "additionalClassifications": [
+                                {
+                                    "scheme": "CPV",
+                                    "id": "19640000",
+                                    "description": "Polythene waste and refuse sacks and bags"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "33711900",
+                                    "description": "Soap"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "33741300",
+                                    "description": "Hand sanitizer"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "33760000",
+                                    "description": "Toilet paper, handkerchiefs, hand towels and serviettes"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "39291000",
+                                    "description": "Laundry supplies"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "39800000",
+                                    "description": "Cleaning and polishing products"
+                                }
+                            ],
+                            "deliveryAddresses": [
+                                {
+                                    "region": "UK",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                }
+                            ],
+                            "relatedLot": "1"
+                        }
+                    ],
+                    "relatedLots": [
+                        "1"
+                    ]
+                }
+            ],
+            "contracts": [
+                {
+                    "id": "1",
+                    "awardID": "1",
+                    "title": "777_26 Cleaning Materials and Janitorial Supplies",
+                    "status": "active",
+                    "period": {
+                        "startDate": "2026-03-27T00:00:00+00:00",
+                        "endDate": "2028-03-26T23:59:59+01:00",
+                        "maxExtentDate": "2030-03-26T23:59:59+00:00"
+                    },
+                    "hasRenewal": true,
+                    "renewal": {
+                        "description": "The framework agreement has the option to extend for up to a further 24 months (under normal circumstances this will either be completed in full or in 12-month periods and is subject to the performance of the framework).\nThe total estimated value for the framework captured in this notice includes the option to extend as noted above."
+                    },
+                    "value": {
+                        "amountGross": 125000000.00,
+                        "amount": 104166667.00,
+                        "currency": "GBP"
+                    },
+                    "aboveThreshold": true,
+                    "dateSigned": "2026-03-27T00:00:00+00:00",
+                    "documents": [
+                        {
+                            "id": "A-14893",
+                            "documentType": "contractSigned",
+                            "description": "777_26 - Framework Agreement",
+                            "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-14893",
+                            "format": "application/pdf"
+                        },
+                        {
+                            "id": "A-14896",
+                            "documentType": "contractSigned",
+                            "description": "777_26 - Form of Contract and Call Off Terms (Framework Schedule 3)",
+                            "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-14896",
+                            "format": "application/pdf"
+                        },
+                        {
+                            "id": "034980-2026",
+                            "documentType": "contractNotice",
+                            "noticeType": "UK7",
+                            "description": "Contract details notice on Find a Tender",
+                            "url": "https://www.find-tender.service.gov.uk/Notice/034980-2026",
+                            "datePublished": "2026-04-17T09:35:11+01:00",
+                            "format": "text/html"
+                        }
+                    ]
+                }
+            ],
+            "language": "en"
+        },
+        {
+            "id": "023737-2026",
+            "tag": [
+                "award",
+                "contract"
+            ],
+            "date": "2026-03-16T16:55:11Z",
+            "initiationType": "tender",
+            "ocid": "ocds-h6vhtk-051bce",
+            "parties": [
+                {
+                    "name": "Leicestershire County Council, trading as ESPO",
+                    "id": "GB-PPON-PYDD-1122-TCVN",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PYDD-1122-TCVN"
+                    },
+                    "address": {
+                        "streetAddress": "Barnsdale Way, Grove Park, Enderby",
+                        "locality": "Leicester",
+                        "postalCode": "LE19 1ES",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKF22"
+                    },
+                    "contactPoint": {
+                        "name": "Place and Environment Procurement Team",
+                        "email": "tenders@espo.org"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "url": "https://www.espo.org/",
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthoritySubCentralGovernment",
+                                "description": "Public authority - sub-central government"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "ALLIANCE DISPOSABLES LIMITED",
+                    "id": "GB-COH-03747333",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "03747333"
+                    },
+                    "address": {
+                        "streetAddress": "Alliance House, Marshfield Bank",
+                        "locality": "Crewe",
+                        "postalCode": "CW2 8UY",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKD62"
+                    },
+                    "contactPoint": {
+                        "email": "publicsector@alliancenational.co.uk"
+                    },
+                    "roles": [
+                        "supplier",
+                        "tenderer"
+                    ],
+                    "details": {
+                        "scale": "large",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    },
+                    "control": {
+                        "description": "Please refer to all details captured on Companies House (under 'People') - includes Directors (5 Active under 'Officers') as well as Persons with significant control listed (Alliance Disposables EOT Trustees Limited) - details as reviewed on 11/03/2026."
+                    }
+                },
+                {
+                    "name": "AUK SUPPLIES LIMITED (t/a AUK Hygiene)",
+                    "id": "GB-COH-05111595",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "05111595"
+                    },
+                    "address": {
+                        "streetAddress": "7 Cavalier Road, Heathfield",
+                        "locality": "Newton Abbot",
+                        "postalCode": "TQ12 6TQ",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKK43"
+                    },
+                    "contactPoint": {
+                        "email": "matt.besley@aukhygiene.com"
+                    },
+                    "roles": [
+                        "supplier",
+                        "tenderer"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    },
+                    "control": {
+                        "description": "Please refer to all details captured on Companies House (under 'People') - includes Directors (5 Active under 'Officers') as well as Persons with significant control listed (Alliance Disposables EOT Trustees Limited) - details as reviewed on 11/03/2026."
+                    }
+                },
+                {
+                    "name": "BUNZL UK LIMITED (t/a Bunzl Cleaning & Hygiene Supplies)",
+                    "id": "GB-COH-02902454",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "02902454"
+                    },
+                    "address": {
+                        "streetAddress": "York House, 45 Seymour Street",
+                        "locality": "London",
+                        "postalCode": "W1H 7JT",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKI32"
+                    },
+                    "contactPoint": {
+                        "email": "tendersteam@bunzlchs.co.uk"
+                    },
+                    "roles": [
+                        "supplier",
+                        "tenderer"
+                    ],
+                    "details": {
+                        "scale": "large",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    },
+                    "control": {
+                        "description": "Please refer to all details captured on Companies House (under 'People') - includes Directors (5 Active under 'Officers') as well as Persons with significant control listed (Alliance Disposables EOT Trustees Limited) - details as reviewed on 11/03/2026."
+                    }
+                },
+                {
+                    "name": "ENVIROCLEAN GLOBAL LTD",
+                    "id": "GB-COH-SC609092",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "SC609092"
+                    },
+                    "address": {
+                        "streetAddress": "Inchyra Road",
+                        "locality": "Grangemouth",
+                        "postalCode": "FK3 9XB",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKM76"
+                    },
+                    "contactPoint": {
+                        "email": "sales@envirocleanglobal.com"
+                    },
+                    "roles": [
+                        "supplier",
+                        "tenderer"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    },
+                    "control": {
+                        "description": "Please refer to all details captured on Companies House (under 'People') - includes Directors (5 Active under 'Officers') as well as Persons with significant control listed (Alliance Disposables EOT Trustees Limited) - details as reviewed on 11/03/2026."
+                    }
+                },
+                {
+                    "name": "KNIGHTON JANITORIAL LIMITED",
+                    "id": "GB-COH-10481291",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "10481291"
+                    },
+                    "address": {
+                        "streetAddress": "Unit 18 Willow Road, Trent Lane Industrial Estate",
+                        "locality": "Derby",
+                        "postalCode": "DE74 2NP",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKF22"
+                    },
+                    "contactPoint": {
+                        "email": "sales@knightonjanitorial.com"
+                    },
+                    "roles": [
+                        "supplier",
+                        "tenderer"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    },
+                    "control": {
+                        "description": "Please refer to all details captured on Companies House (under 'People') - includes Directors (5 Active under 'Officers') as well as Persons with significant control listed (Alliance Disposables EOT Trustees Limited) - details as reviewed on 11/03/2026."
+                    }
+                },
+                {
+                    "name": "LYRECO UK LIMITED",
+                    "id": "GB-COH-00442696",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "00442696"
+                    },
+                    "address": {
+                        "streetAddress": "Deer Park Court, Donnington Wood",
+                        "locality": "Telford",
+                        "postalCode": "TF2 7NB",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKG21"
+                    },
+                    "contactPoint": {
+                        "email": "ccs.framework@lyreco.com"
+                    },
+                    "roles": [
+                        "supplier",
+                        "tenderer"
+                    ],
+                    "details": {
+                        "scale": "large",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    },
+                    "control": {
+                        "description": "Please refer to all details captured on Companies House (under 'People') - includes Directors (5 Active under 'Officers') as well as Persons with significant control listed (Alliance Disposables EOT Trustees Limited) - details as reviewed on 11/03/2026."
+                    }
+                },
+                {
+                    "name": "NOBISCO LIMITED",
+                    "id": "GB-COH-01945617",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "01945617"
+                    },
+                    "address": {
+                        "streetAddress": "20 Gavin Way, Nexus Point, Holford Broadlands",
+                        "locality": "Birmingham",
+                        "postalCode": "B6 7AF",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKG31"
+                    },
+                    "contactPoint": {
+                        "email": "sales@nobisco.co.uk"
+                    },
+                    "roles": [
+                        "supplier",
+                        "tenderer"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    },
+                    "control": {
+                        "description": "Please refer to all details captured on Companies House (under 'People') - includes Directors (5 Active under 'Officers') as well as Persons with significant control listed (Alliance Disposables EOT Trustees Limited) - details as reviewed on 11/03/2026."
+                    }
+                },
+                {
+                    "name": "SMI INT GROUP LIMITED",
+                    "id": "GB-COH-07644080",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "07644080"
+                    },
+                    "address": {
+                        "streetAddress": "Vision House, Bedford Road",
+                        "locality": "Petersfield",
+                        "postalCode": "GU32 3QB",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKJ36"
+                    },
+                    "contactPoint": {
+                        "email": "tenders@smigroupuk.com"
+                    },
+                    "roles": [
+                        "supplier",
+                        "tenderer"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    },
+                    "control": {
+                        "description": "Please refer to all details captured on Companies House (under 'People') - includes Directors (5 Active under 'Officers') as well as Persons with significant control listed (Alliance Disposables EOT Trustees Limited) - details as reviewed on 11/03/2026."
+                    }
+                },
+                {
+                    "name": "BANNER GROUP LIMITED",
+                    "id": "GB-COH-05510758",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "05510758"
+                    },
+                    "address": {
+                        "streetAddress": "Newland House, Unit 2, Tuscany Park",
+                        "locality": "Normanton",
+                        "postalCode": "WF6 2TZ",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKE45"
+                    },
+                    "roles": [
+                        "tenderer"
+                    ],
+                    "details": {
+                        "scale": "large",
+                        "vcse": false
+                    }
+                },
+                {
+                    "name": "BFS GROUP LIMITED (t/a Bidfood)",
+                    "id": "GB-COH-00239718",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "00239718"
+                    },
+                    "address": {
+                        "streetAddress": "814 Leigh Road",
+                        "locality": "Slough",
+                        "postalCode": "SL1 4BD",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKJ11"
+                    },
+                    "roles": [
+                        "tenderer"
+                    ],
+                    "details": {
+                        "scale": "large",
+                        "vcse": false
+                    }
+                },
+                {
+                    "name": "CASTLE (EU) LIMITED",
+                    "id": "GB-COH-08334007",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "08334007"
+                    },
+                    "address": {
+                        "streetAddress": "Castle Trading Estate, Portchester",
+                        "locality": "Fareham",
+                        "postalCode": "PO16 9SF",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKJ35"
+                    },
+                    "roles": [
+                        "tenderer"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false
+                    }
+                },
+                {
+                    "name": "CHEMISURE LIMITED",
+                    "id": "GB-COH-03836481",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "03836481"
+                    },
+                    "address": {
+                        "streetAddress": "Unit 7 Knights Park Hussey Road, Battlefield Enterprise Park",
+                        "locality": "Shrewsbury",
+                        "postalCode": "SY1 3TE",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKG22"
+                    },
+                    "roles": [
+                        "tenderer"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false
+                    }
+                },
+                {
+                    "name": "FULLI'S PAPERWARE LIMITED",
+                    "id": "GB-COH-04970483",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "04970483"
+                    },
+                    "address": {
+                        "streetAddress": "Unit 2 King Street",
+                        "locality": "Gateshead",
+                        "postalCode": "NE8 2YP",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKC22"
+                    },
+                    "roles": [
+                        "tenderer"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false
+                    }
+                },
+                {
+                    "name": "MERTON GROUP (UK) LIMITED",
+                    "id": "GB-COH-01405254",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "01405254"
+                    },
+                    "address": {
+                        "streetAddress": "Unit 9, Foxholes Road, Merton Business Park",
+                        "locality": "Leicester",
+                        "postalCode": "LE3 1TH",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKF21"
+                    },
+                    "roles": [
+                        "tenderer"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false
+                    }
+                },
+                {
+                    "name": "NINE GROUP INTERNATIONAL LTD",
+                    "id": "GB-COH-08409526",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "08409526"
+                    },
+                    "address": {
+                        "streetAddress": "Bridge House, Pattenden Lane, Marden",
+                        "locality": "Tonbridge",
+                        "postalCode": "TN12 9QJ",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKJ45"
+                    },
+                    "roles": [
+                        "tenderer"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false
+                    }
+                },
+                {
+                    "name": "PATTERSONS (BRISTOL) LIMITED",
+                    "id": "GB-COH-01107210",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "01107210"
+                    },
+                    "address": {
+                        "streetAddress": "Winterstoke Road",
+                        "locality": "Bristol",
+                        "postalCode": "BS3 2NS",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKK11"
+                    },
+                    "roles": [
+                        "tenderer"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false
+                    }
+                },
+                {
+                    "name": "PROFESSIONAL PAPER SUPPLIES LIMITED",
+                    "id": "GB-COH-03767824",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "03767824"
+                    },
+                    "address": {
+                        "streetAddress": "2 Hackness Road Northminster Business Park, Northfield Lane",
+                        "locality": "York",
+                        "postalCode": "YO26 6QR",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKE21"
+                    },
+                    "roles": [
+                        "tenderer"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false
+                    }
+                },
+                {
+                    "name": "REDLAND EMBH GROUP LIMITED (t/a Syncare)",
+                    "id": "GB-COH-02901810",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "02901810"
+                    },
+                    "address": {
+                        "streetAddress": "Unit 5 Sterling Way, Norcot Road",
+                        "locality": "Reading",
+                        "postalCode": "RG30 6HW",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKJ11"
+                    },
+                    "roles": [
+                        "tenderer"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false
+                    }
+                },
+                {
+                    "name": "KILLIS LIMITED",
+                    "id": "GB-COH-11267059",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "11267059"
+                    },
+                    "address": {
+                        "streetAddress": "1a Orgreave Road",
+                        "locality": "Sheffield",
+                        "postalCode": "S13 9LQ",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKE32"
+                    },
+                    "roles": [
+                        "tenderer"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-PPON-PYDD-1122-TCVN",
+                "name": "Leicestershire County Council, trading as ESPO"
+            },
+            "tender": {
+                "id": "777_26",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "777_26 Cleaning Materials and Janitorial Supplies",
+                "description": "The procurement has been undertaken as per UK4 Tender notice identifier: 2025/S 000-086076; Procurement identifier (OCID): ocds-h6vhtk-051bce.\nAn ESPO national framework for the supply & direct delivery of cleaning materials and janitorial supplies to eligible customers, specifically those with bulk supply requirements.\nThe Framework is NOT divided into lots.",
+                "status": "complete",
+                "procurementMethod": "open",
+                "procurementMethodDetails": "Open procedure",
+                "techniques": {
+                    "hasFrameworkAgreement": true
+                },
+                "lots": [
+                    {
+                        "id": "1",
+                        "status": "complete"
+                    }
+                ]
+            },
+            "bids": {
+                "details": [
+                    {
+                        "id": "1",
+                        "status": "valid",
+                        "tenderers": [
+                            {
+                                "id": "GB-COH-03747333",
+                                "name": "ALLIANCE DISPOSABLES LIMITED"
+                            }
+                        ],
+                        "relatedLots": [
+                            "1"
+                        ]
+                    },
+                    {
+                        "id": "2",
+                        "status": "valid",
+                        "tenderers": [
+                            {
+                                "id": "GB-COH-05111595",
+                                "name": "AUK SUPPLIES LIMITED (t/a AUK Hygiene)"
+                            }
+                        ],
+                        "relatedLots": [
+                            "1"
+                        ]
+                    },
+                    {
+                        "id": "3",
+                        "status": "valid",
+                        "tenderers": [
+                            {
+                                "id": "GB-COH-02902454",
+                                "name": "BUNZL UK LIMITED (t/a Bunzl Cleaning & Hygiene Supplies)"
+                            }
+                        ],
+                        "relatedLots": [
+                            "1"
+                        ]
+                    },
+                    {
+                        "id": "4",
+                        "status": "valid",
+                        "tenderers": [
+                            {
+                                "id": "GB-COH-SC609092",
+                                "name": "ENVIROCLEAN GLOBAL LTD"
+                            }
+                        ],
+                        "relatedLots": [
+                            "1"
+                        ]
+                    },
+                    {
+                        "id": "5",
+                        "status": "valid",
+                        "tenderers": [
+                            {
+                                "id": "GB-COH-10481291",
+                                "name": "KNIGHTON JANITORIAL LIMITED"
+                            }
+                        ],
+                        "relatedLots": [
+                            "1"
+                        ]
+                    },
+                    {
+                        "id": "6",
+                        "status": "valid",
+                        "tenderers": [
+                            {
+                                "id": "GB-COH-00442696",
+                                "name": "LYRECO UK LIMITED"
+                            }
+                        ],
+                        "relatedLots": [
+                            "1"
+                        ]
+                    },
+                    {
+                        "id": "7",
+                        "status": "valid",
+                        "tenderers": [
+                            {
+                                "id": "GB-COH-01945617",
+                                "name": "NOBISCO LIMITED"
+                            }
+                        ],
+                        "relatedLots": [
+                            "1"
+                        ]
+                    },
+                    {
+                        "id": "8",
+                        "status": "valid",
+                        "tenderers": [
+                            {
+                                "id": "GB-COH-07644080",
+                                "name": "SMI INT GROUP LIMITED"
+                            }
+                        ],
+                        "relatedLots": [
+                            "1"
+                        ]
+                    },
+                    {
+                        "id": "9",
+                        "status": "valid",
+                        "tenderers": [
+                            {
+                                "id": "GB-COH-05510758",
+                                "name": "BANNER GROUP LIMITED"
+                            }
+                        ],
+                        "relatedLots": [
+                            "1"
+                        ]
+                    },
+                    {
+                        "id": "10",
+                        "status": "valid",
+                        "tenderers": [
+                            {
+                                "id": "GB-COH-00239718",
+                                "name": "BFS GROUP LIMITED (t/a Bidfood)"
+                            }
+                        ],
+                        "relatedLots": [
+                            "1"
+                        ]
+                    },
+                    {
+                        "id": "11",
+                        "status": "valid",
+                        "tenderers": [
+                            {
+                                "id": "GB-COH-08334007",
+                                "name": "CASTLE (EU) LIMITED"
+                            }
+                        ],
+                        "relatedLots": [
+                            "1"
+                        ]
+                    },
+                    {
+                        "id": "12",
+                        "status": "valid",
+                        "tenderers": [
+                            {
+                                "id": "GB-COH-03836481",
+                                "name": "CHEMISURE LIMITED"
+                            }
+                        ],
+                        "relatedLots": [
+                            "1"
+                        ]
+                    },
+                    {
+                        "id": "13",
+                        "status": "valid",
+                        "tenderers": [
+                            {
+                                "id": "GB-COH-04970483",
+                                "name": "FULLI'S PAPERWARE LIMITED"
+                            }
+                        ],
+                        "relatedLots": [
+                            "1"
+                        ]
+                    },
+                    {
+                        "id": "14",
+                        "status": "valid",
+                        "tenderers": [
+                            {
+                                "id": "GB-COH-01405254",
+                                "name": "MERTON GROUP (UK) LIMITED"
+                            }
+                        ],
+                        "relatedLots": [
+                            "1"
+                        ]
+                    },
+                    {
+                        "id": "15",
+                        "status": "valid",
+                        "tenderers": [
+                            {
+                                "id": "GB-COH-08409526",
+                                "name": "NINE GROUP INTERNATIONAL LTD"
+                            }
+                        ],
+                        "relatedLots": [
+                            "1"
+                        ]
+                    },
+                    {
+                        "id": "16",
+                        "status": "valid",
+                        "tenderers": [
+                            {
+                                "id": "GB-COH-01107210",
+                                "name": "PATTERSONS (BRISTOL) LIMITED"
+                            }
+                        ],
+                        "relatedLots": [
+                            "1"
+                        ]
+                    },
+                    {
+                        "id": "17",
+                        "status": "valid",
+                        "tenderers": [
+                            {
+                                "id": "GB-COH-03767824",
+                                "name": "PROFESSIONAL PAPER SUPPLIES LIMITED"
+                            }
+                        ],
+                        "relatedLots": [
+                            "1"
+                        ]
+                    },
+                    {
+                        "id": "18",
+                        "status": "valid",
+                        "tenderers": [
+                            {
+                                "id": "GB-COH-02901810",
+                                "name": "REDLAND EMBH GROUP LIMITED (t/a Syncare)"
+                            }
+                        ],
+                        "relatedLots": [
+                            "1"
+                        ]
+                    },
+                    {
+                        "id": "19",
+                        "status": "valid",
+                        "tenderers": [
+                            {
+                                "id": "GB-COH-11267059",
+                                "name": "KILLIS LIMITED"
+                            }
+                        ],
+                        "relatedLots": [
+                            "1"
+                        ]
+                    }
+                ],
+                "statistics": [
+                    {
+                        "id": "1",
+                        "measure": "bids",
+                        "value": 23,
+                        "relatedLot": "1"
+                    },
+                    {
+                        "id": "2",
+                        "measure": "finalStageBids",
+                        "value": 19,
+                        "relatedLot": "1"
+                    },
+                    {
+                        "id": "3",
+                        "measure": "smeFinalStageBids",
+                        "value": 14,
+                        "relatedLot": "1"
+                    },
+                    {
+                        "id": "4",
+                        "measure": "vcseFinalStageBids",
+                        "value": 0,
+                        "relatedLot": "1"
+                    }
+                ]
+            },
+            "awards": [
+                {
+                    "id": "1",
+                    "title": "777_26 Cleaning Materials and Janitorial Supplies",
+                    "status": "pending",
+                    "date": "2026-03-12T00:00:00+00:00",
+                    "value": {
+                        "amountGross": 125000000.00,
+                        "amount": 104166667.00,
+                        "currency": "GBP"
+                    },
+                    "mainProcurementCategory": "goods",
+                    "aboveThreshold": true,
+                    "suppliers": [
+                        {
+                            "id": "GB-COH-03747333",
+                            "name": "ALLIANCE DISPOSABLES LIMITED"
+                        },
+                        {
+                            "id": "GB-COH-05111595",
+                            "name": "AUK SUPPLIES LIMITED (t/a AUK Hygiene)"
+                        },
+                        {
+                            "id": "GB-COH-02902454",
+                            "name": "BUNZL UK LIMITED (t/a Bunzl Cleaning & Hygiene Supplies)"
+                        },
+                        {
+                            "id": "GB-COH-SC609092",
+                            "name": "ENVIROCLEAN GLOBAL LTD"
+                        },
+                        {
+                            "id": "GB-COH-10481291",
+                            "name": "KNIGHTON JANITORIAL LIMITED"
+                        },
+                        {
+                            "id": "GB-COH-00442696",
+                            "name": "LYRECO UK LIMITED"
+                        },
+                        {
+                            "id": "GB-COH-01945617",
+                            "name": "NOBISCO LIMITED"
+                        },
+                        {
+                            "id": "GB-COH-07644080",
+                            "name": "SMI INT GROUP LIMITED"
+                        }
+                    ],
+                    "items": [
+                        {
+                            "id": "1",
+                            "additionalClassifications": [
+                                {
+                                    "scheme": "CPV",
+                                    "id": "19640000",
+                                    "description": "Polythene waste and refuse sacks and bags"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "33711900",
+                                    "description": "Soap"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "33741300",
+                                    "description": "Hand sanitizer"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "33760000",
+                                    "description": "Toilet paper, handkerchiefs, hand towels and serviettes"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "39291000",
+                                    "description": "Laundry supplies"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "39800000",
+                                    "description": "Cleaning and polishing products"
+                                }
+                            ],
+                            "deliveryAddresses": [
+                                {
+                                    "region": "UK",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                }
+                            ],
+                            "relatedLot": "1"
+                        }
+                    ],
+                    "standstillPeriod": {
+                        "endDate": "2026-03-26T23:59:59+00:00"
+                    },
+                    "contractPeriod": {
+                        "startDate": "2026-03-27T00:00:00+00:00",
+                        "endDate": "2028-03-26T23:59:59+01:00",
+                        "maxExtentDate": "2030-03-26T23:59:59+00:00"
+                    },
+                    "hasRenewal": true,
+                    "renewal": {
+                        "description": "The framework agreement has the option to extend for up to a further 24 months (under normal circumstances this will either be completed in full or in 12-month periods and is subject to the performance of the framework).\nThe total estimated framework value captured in this notice includes the option to extend as noted above."
+                    },
+                    "relatedLots": [
+                        "1"
+                    ],
+                    "documents": [
+                        {
+                            "id": "023737-2026",
+                            "documentType": "awardNotice",
+                            "noticeType": "UK6",
+                            "description": "Contract award notice on Find a Tender",
+                            "url": "https://www.find-tender.service.gov.uk/Notice/023737-2026",
+                            "datePublished": "2026-03-16T16:55:11Z",
+                            "format": "text/html"
+                        }
+                    ],
+                    "assessmentSummariesDateSent": "2026-03-16T00:00:00+00:00",
+                    "milestones": [
+                        {
+                            "id": "1",
+                            "type": "futureSignatureDate",
+                            "dueDate": "2026-03-27T23:59:59+00:00",
+                            "status": "scheduled"
+                        }
+                    ]
+                }
+            ],
+            "language": "en"
+        },
+        {
+            "id": "086076-2025",
+            "tag": [
+                "tenderUpdate"
+            ],
+            "date": "2025-12-24T10:21:07Z",
+            "initiationType": "tender",
+            "ocid": "ocds-h6vhtk-051bce",
+            "parties": [
+                {
+                    "name": "Leicestershire County Council, trading as ESPO",
+                    "id": "GB-PPON-PYDD-1122-TCVN",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PYDD-1122-TCVN"
+                    },
+                    "address": {
+                        "streetAddress": "Barnsdale Way, Grove Park, Enderby",
+                        "locality": "Leicester",
+                        "postalCode": "LE19 1ES",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKF22"
+                    },
+                    "contactPoint": {
+                        "name": "Place and Environment Procurement Team",
+                        "email": "tenders@espo.org"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "url": "https://www.espo.org/",
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthoritySubCentralGovernment",
+                                "description": "Public authority - sub-central government"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-PPON-PYDD-1122-TCVN",
+                "name": "Leicestershire County Council, trading as ESPO"
+            },
+            "tender": {
+                "id": "777_26",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "777_26 Cleaning Materials and Janitorial Supplies",
+                "description": "An ESPO national framework for the supply & direct delivery of cleaning materials and janitorial supplies to eligible customers, specifically those with bulk supply requirements.\nThe Framework is NOT divided into lots.\nPlease refer to the tender documents for further details - the closing date for submission of Tenders has been extended to 12:00 (12 noon) on 26 January 2026.\nTo tender (please proceed to step (e) if an expression of interest has already been completed):\n(a) Go to https://www.eastmidstenders.org/; (b) Register (if not already registered on ProContract); (c) Search for tender opportunity '777_26' (via \"View Opportunities\" from the EastMidsTenders Portal); (d) Express an interest; (e) Download the tender documents (from the ProContract Activity summary screen).\nAny questions or clarifications relating to this tender opportunity should be submitted to ESPO as a message on the eProcurement Portal, once an Expression of interest has been completed.",
+                "status": "active",
+                "items": [
+                    {
+                        "id": "1",
+                        "additionalClassifications": [
+                            {
+                                "scheme": "CPV",
+                                "id": "19640000",
+                                "description": "Polythene waste and refuse sacks and bags"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "33711900",
+                                "description": "Soap"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "33741300",
+                                "description": "Hand sanitizer"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "33760000",
+                                "description": "Toilet paper, handkerchiefs, hand towels and serviettes"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "39291000",
+                                "description": "Laundry supplies"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "39800000",
+                                "description": "Cleaning and polishing products"
+                            }
+                        ],
+                        "deliveryAddresses": [
+                            {
+                                "region": "UK",
+                                "country": "GB",
+                                "countryName": "United Kingdom"
+                            }
+                        ],
+                        "relatedLot": "1"
+                    }
+                ],
+                "value": {
+                    "amountGross": 125000000,
+                    "currency": "GBP"
+                },
+                "procurementMethod": "open",
+                "procurementMethodDetails": "Open procedure",
+                "mainProcurementCategory": "goods",
+                "aboveThreshold": true,
+                "coveredBy": [
+                    "GPA"
+                ],
+                "participationFees": [
+                    {
+                        "type": [
+                            "win"
+                        ],
+                        "relativeValue": {
+                            "proportion": 0.01,
+                            "monetaryValue": "award"
+                        },
+                        "description": "As a public body, ESPO have a statutory obligation to recover the costs incurred in the management of this Framework. This obligation is met by means of a Framework Fee which will be payable by the Suppliers to ESPO, and is calculated based on the invoiced value to the customer by the supplier. Framework fee payments will be invoiced quarterly and will be plus VAT at the prevailing rate.\nFor further details, please refer to the tender documents.",
+                        "id": "ocds-h6vhtk-051bce"
+                    }
+                ],
+                "techniques": {
+                    "hasFrameworkAgreement": true,
+                    "frameworkAgreement": {
+                        "method": "withAndWithoutReopeningCompetition",
+                        "type": "open",
+                        "buyerCategories": "As a Centralised procurement authority as defined in the Procurement Act 2023, the Framework is open for use by Public Bodies (defined at https://www.espo.org/amfile/file/download/file/9608/) that also fall into one of the following classifications of user throughout all administrative regions of the UK: Local Authorities; Educational Establishments (including Academies); Central Government Departments and Agencies; Police, Fire & Rescue and Coastguard Emergency Services; NHS and HSC Bodies, including Ambulance Services; Registered Charities; Registered Social Landlords; The Corporate Office of the House of Lords, The Corporate Officer of the House of Commons; or any public body established by or under the Scotland Act 1998 or any Act of the Scottish Parliament. Details on general classification of end user establishments and geographical areas are available at: https://www.espo.org/legal.",
+                        "description": "The Framework will be accessible via Call-off without competition, and Call-off with competition (Further Competitive Selection Process).\nPlease note that once this Framework is established, the right is reserved by the Customer when running a further competitive selection process, to invite the Suppliers to participate in an eAuction.\nPlease refer to the tender documents for any further details.\nESPO Trading Limited Second Framework:\nESPO has established a commercial trading company, ESPO Trading Limited, whose target clients are third sector organisations such as national and local charities, public sector mutual organisations and other organisations involved in the delivery of services to or for the public sector. The successful Supplier may be asked to enter into an additional separate framework agreement (the Second Framework) with ESPO Trading Limited on materially similar terms to that found in the tender pack to be entered into by ESPO itself.\nAny Second Framework agreement will be a purely commercial agreement and will, for the avoidance of doubt, not be governed by the Procurement Act 2023 or other public procurement legislation. ESPO Trading Limited may enter into the second framework agreement with the successful supplier and make it available to third sector clients who themselves are not required to follow the Procurement Act 2023 or other public procurement legislation. Accordingly, this is provided for tenderers information only.",
+                        "buyerLocationRestrictions": [
+                            {
+                                "gazetteer": {
+                                    "scheme": "GB-ITL",
+                                    "identifiers": [
+                                        "UK"
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                "submissionMethodDetails": "Refer to all instructions captured via https://www.eastmidstenders.org/.",
+                "submissionTerms": {
+                    "electronicSubmissionPolicy": "allowed",
+                    "languages": [
+                        "en"
+                    ]
+                },
+                "tenderPeriod": {
+                    "endDate": "2026-01-26T12:00:00Z"
+                },
+                "enquiryPeriod": {
+                    "endDate": "2026-01-19T17:00:00Z"
+                },
+                "awardPeriod": {
+                    "endDate": "2026-02-13T23:59:59Z"
+                },
+                "lots": [
+                    {
+                        "id": "1",
+                        "status": "active",
+                        "value": {
+                            "amountGross": 125000000,
+                            "currency": "GBP"
+                        },
+                        "awardCriteria": {
+                            "criteria": [
+                                {
+                                    "type": "price",
+                                    "name": "Price",
+                                    "numbers": [
+                                        {
+                                            "number": 50,
+                                            "weight": "percentageExact"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "quality",
+                                    "name": "Non-Price",
+                                    "numbers": [
+                                        {
+                                            "number": 50,
+                                            "weight": "percentageExact"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "selectionCriteria": {
+                            "criteria": [
+                                {
+                                    "type": "economic",
+                                    "description": "Refer to the tender documents for conditions of participation (note: the Procurement Specific Questionnaire including Conditions of Participation questions, is captured as a Question set in the eProcurement Portal, ProContract, and is completed online there once a response has been started)."
+                                },
+                                {
+                                    "type": "technical",
+                                    "description": "Refer to the tender documents for conditions of participation (note: the Procurement Specific Questionnaire including Conditions of Participation questions, is captured as a Question set in the eProcurement Portal, ProContract, and is completed online there once a response has been started)."
+                                }
+                            ]
+                        },
+                        "suitability": {
+                            "sme": true
+                        },
+                        "contractPeriod": {
+                            "startDate": "2026-02-27T00:00:00Z",
+                            "endDate": "2028-01-31T23:59:59Z",
+                            "maxExtentDate": "2030-01-31T23:59:59Z"
+                        },
+                        "hasRenewal": true,
+                        "renewal": {
+                            "description": "The framework agreement has the option to extend for up to a further 24 months (under normal circumstances this will either be completed in full or in 12-month periods and is subject to the performance of the framework).\nTotal estimated values captured in this notice include the option to extend the framework as noted above."
+                        }
+                    }
+                ],
+                "lotDetails": {
+                    "noLotsDivisionRationale": "It has been decided not to divide the framework into lots, its purpose being that customers will purchase all their cleaning product requirements in bulk, from a single supplier. Neither is it considered necessary to add regional sub-lots as:\na) products and prices tend not to vary from region to region;\nb) for these intended bulk orders, premarket engagement has shown that delivery throughout England (with the option to serve Wales, Scotland and Northern Ireland) is a viable option;\nc) ESPO also has a catalogue framework for provision of cleaning materials which is divided into lots & therefore offers an alternative opportunity to suppliers operating on a smaller scale or more localised basis."
+                },
+                "documents": [
+                    {
+                        "id": "conflictOfInterest",
+                        "documentType": "conflictOfInterest",
+                        "description": "Not published"
+                    },
+                    {
+                        "id": "L-1",
+                        "documentType": "technicalSpecifications",
+                        "description": "Please refer to the tender documents (see above for further details including summary instructions on how to access these).",
+                        "url": "https://www.eastmidstenders.org/"
+                    },
+                    {
+                        "id": "L-2",
+                        "documentType": "biddingDocuments",
+                        "description": "To tender (please proceed to step (e) if an expression of interest has already been completed):\n(a) Go to https://www.eastmidstenders.org/; (b) Register (if not already registered on ProContract); (c) Search for tender opportunity '777_26' (via \"View Opportunities\" from the EastMidsTenders Portal); (d) Express an interest; (e) Download the tender documents (from the ProContract Activity summary screen).",
+                        "url": "https://www.eastmidstenders.org/"
+                    },
+                    {
+                        "id": "086076-2025",
+                        "documentType": "tenderNotice",
+                        "noticeType": "UK4",
+                        "description": "Tender notice on Find a Tender",
+                        "url": "https://www.find-tender.service.gov.uk/Notice/086076-2025",
+                        "datePublished": "2025-12-24T10:21:07Z",
+                        "format": "text/html"
+                    }
+                ],
+                "amendments": [
+                    {
+                        "description": "The Tender submission deadline has been extended to 26 January 2026, 12:00pm. The Enquiry (clarification) deadline has also been extended to 19 January 2026, 5:00pm.",
+                        "id": "086076-2025"
+                    }
+                ]
+            },
+            "language": "en"
+        },
+        {
+            "id": "084772-2025",
+            "tag": [
+                "tender"
+            ],
+            "date": "2025-12-19T10:52:36Z",
+            "initiationType": "tender",
+            "ocid": "ocds-h6vhtk-051bce",
+            "parties": [
+                {
+                    "name": "Leicestershire County Council, trading as ESPO",
+                    "id": "GB-PPON-PYDD-1122-TCVN",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PYDD-1122-TCVN"
+                    },
+                    "address": {
+                        "streetAddress": "Barnsdale Way, Grove Park, Enderby",
+                        "locality": "Leicester",
+                        "postalCode": "LE19 1ES",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKF22"
+                    },
+                    "contactPoint": {
+                        "name": "Place and Environment Procurement Team",
+                        "email": "tenders@espo.org"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "url": "https://www.espo.org/",
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthoritySubCentralGovernment",
+                                "description": "Public authority - sub-central government"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-PPON-PYDD-1122-TCVN",
+                "name": "Leicestershire County Council, trading as ESPO"
+            },
+            "tender": {
+                "id": "777_26",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "777_26 Cleaning Materials and Janitorial Supplies",
+                "description": "An ESPO national framework for the supply & direct delivery of cleaning materials and janitorial supplies to eligible customers, specifically those with bulk supply requirements.\nThe Framework is NOT divided into lots.\nPlease refer to the tender documents for further details - the closing date for submission of Tenders is 12:00 (12 noon) on 22 January 2026.\nTo tender (please proceed to step (e) if an expression of interest has already been completed):\n(a) Go to https://www.eastmidstenders.org/; (b) Register (if not already registered on ProContract); (c) Search for tender opportunity '777_26' (via \"View Opportunities\" from the EastMidsTenders Portal); (d) Express an interest; (e) Download the tender documents (from the ProContract Activity summary screen).\nAny questions or clarifications relating to this tender opportunity should be submitted to ESPO as a message on the eProcurement Portal, once an Expression of interest has been completed.",
+                "status": "active",
+                "items": [
+                    {
+                        "id": "1",
+                        "additionalClassifications": [
+                            {
+                                "scheme": "CPV",
+                                "id": "19640000",
+                                "description": "Polythene waste and refuse sacks and bags"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "33711900",
+                                "description": "Soap"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "33741300",
+                                "description": "Hand sanitizer"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "33760000",
+                                "description": "Toilet paper, handkerchiefs, hand towels and serviettes"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "39291000",
+                                "description": "Laundry supplies"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "39800000",
+                                "description": "Cleaning and polishing products"
+                            }
+                        ],
+                        "deliveryAddresses": [
+                            {
+                                "region": "UK",
+                                "country": "GB",
+                                "countryName": "United Kingdom"
+                            }
+                        ],
+                        "relatedLot": "1"
+                    }
+                ],
+                "value": {
+                    "amountGross": 125000000,
+                    "currency": "GBP"
+                },
+                "procurementMethod": "open",
+                "procurementMethodDetails": "Open procedure",
+                "mainProcurementCategory": "goods",
+                "aboveThreshold": true,
+                "coveredBy": [
+                    "GPA"
+                ],
+                "participationFees": [
+                    {
+                        "type": [
+                            "win"
+                        ],
+                        "relativeValue": {
+                            "proportion": 0.01,
+                            "monetaryValue": "award"
+                        },
+                        "description": "As a public body, ESPO have a statutory obligation to recover the costs incurred in the management of this Framework. This obligation is met by means of a Framework Fee which will be payable by the Suppliers to ESPO, and is calculated based on the invoiced value to the customer by the supplier. Framework fee payments will be invoiced quarterly and will be plus VAT at the prevailing rate.\nFor further details, please refer to the tender documents.",
+                        "id": "ocds-h6vhtk-051bce"
+                    }
+                ],
+                "techniques": {
+                    "hasFrameworkAgreement": true,
+                    "frameworkAgreement": {
+                        "method": "withAndWithoutReopeningCompetition",
+                        "type": "open",
+                        "buyerCategories": "As a Centralised procurement authority as defined in the Procurement Act 2023, the Framework is open for use by Public Bodies (defined at https://www.espo.org/amfile/file/download/file/9608/) that also fall into one of the following classifications of user throughout all administrative regions of the UK: Local Authorities; Educational Establishments (including Academies); Central Government Departments and Agencies; Police, Fire & Rescue and Coastguard Emergency Services; NHS and HSC Bodies, including Ambulance Services; Registered Charities; Registered Social Landlords; The Corporate Office of the House of Lords, The Corporate Officer of the House of Commons; or any public body established by or under the Scotland Act 1998 or any Act of the Scottish Parliament. Details on general classification of end user establishments and geographical areas are available at: https://www.espo.org/legal.",
+                        "description": "The Framework will be accessible via Call-off without competition, and Call-off with competition (Further Competitive Selection Process).\nPlease note that once this Framework is established, the right is reserved by the Customer when running a further competitive selection process, to invite the Suppliers to participate in an eAuction.\nPlease refer to the tender documents for any further details.\nESPO Trading Limited Second Framework:\nESPO has established a commercial trading company, ESPO Trading Limited, whose target clients are third sector organisations such as national and local charities, public sector mutual organisations and other organisations involved in the delivery of services to or for the public sector. The successful Supplier may be asked to enter into an additional separate framework agreement (the Second Framework) with ESPO Trading Limited on materially similar terms to that found in the tender pack to be entered into by ESPO itself.\nAny Second Framework agreement will be a purely commercial agreement and will, for the avoidance of doubt, not be governed by the Procurement Act 2023 or other public procurement legislation. ESPO Trading Limited may enter into the second framework agreement with the successful supplier and make it available to third sector clients who themselves are not required to follow the Procurement Act 2023 or other public procurement legislation. Accordingly, this is provided for tenderers information only.",
+                        "buyerLocationRestrictions": [
+                            {
+                                "gazetteer": {
+                                    "scheme": "GB-ITL",
+                                    "identifiers": [
+                                        "UK"
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                "submissionMethodDetails": "Refer to all instructions captured via https://www.eastmidstenders.org/.",
+                "submissionTerms": {
+                    "electronicSubmissionPolicy": "allowed",
+                    "languages": [
+                        "en"
+                    ]
+                },
+                "tenderPeriod": {
+                    "endDate": "2026-01-22T12:00:00Z"
+                },
+                "enquiryPeriod": {
+                    "endDate": "2026-01-15T17:00:00Z"
+                },
+                "awardPeriod": {
+                    "endDate": "2026-02-13T23:59:59Z"
+                },
+                "lots": [
+                    {
+                        "id": "1",
+                        "status": "active",
+                        "value": {
+                            "amountGross": 125000000,
+                            "currency": "GBP"
+                        },
+                        "awardCriteria": {
+                            "criteria": [
+                                {
+                                    "type": "price",
+                                    "name": "Price",
+                                    "numbers": [
+                                        {
+                                            "number": 50,
+                                            "weight": "percentageExact"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "quality",
+                                    "name": "Non-Price",
+                                    "numbers": [
+                                        {
+                                            "number": 50,
+                                            "weight": "percentageExact"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "selectionCriteria": {
+                            "criteria": [
+                                {
+                                    "type": "economic",
+                                    "description": "Refer to the tender documents for conditions of participation (note: the Procurement Specific Questionnaire including Conditions of Participation questions, is captured as a Question set in the eProcurement Portal, ProContract, and is completed online there once a response has been started)."
+                                },
+                                {
+                                    "type": "technical",
+                                    "description": "Refer to the tender documents for conditions of participation (note: the Procurement Specific Questionnaire including Conditions of Participation questions, is captured as a Question set in the eProcurement Portal, ProContract, and is completed online there once a response has been started)."
+                                }
+                            ]
+                        },
+                        "suitability": {
+                            "sme": true
+                        },
+                        "contractPeriod": {
+                            "startDate": "2026-02-27T00:00:00Z",
+                            "endDate": "2028-01-31T23:59:59Z",
+                            "maxExtentDate": "2030-01-31T23:59:59Z"
+                        },
+                        "hasRenewal": true,
+                        "renewal": {
+                            "description": "The framework agreement has the option to extend for up to a further 24 months (under normal circumstances this will either be completed in full or in 12-month periods and is subject to the performance of the framework).\nTotal estimated values captured in this notice include the option to extend the framework as noted above."
+                        }
+                    }
+                ],
+                "lotDetails": {
+                    "noLotsDivisionRationale": "It has been decided not to divide the framework into lots, its purpose being that customers will purchase all their cleaning product requirements in bulk, from a single supplier. Neither is it considered necessary to add regional sub-lots as:\na) products and prices tend not to vary from region to region;\nb) for these intended bulk orders, premarket engagement has shown that delivery throughout England (with the option to serve Wales, Scotland and Northern Ireland) is a viable option;\nc) ESPO also has a catalogue framework for provision of cleaning materials which is divided into lots & therefore offers an alternative opportunity to suppliers operating on a smaller scale or more localised basis."
+                },
+                "documents": [
+                    {
+                        "id": "conflictOfInterest",
+                        "documentType": "conflictOfInterest",
+                        "description": "Not published"
+                    },
+                    {
+                        "id": "L-1",
+                        "documentType": "technicalSpecifications",
+                        "description": "Please refer to the tender documents (see above for further details including summary instructions on how to access these).",
+                        "url": "https://www.eastmidstenders.org/"
+                    },
+                    {
+                        "id": "L-2",
+                        "documentType": "biddingDocuments",
+                        "description": "To tender (please proceed to step (e) if an expression of interest has already been completed):\n(a) Go to https://www.eastmidstenders.org/; (b) Register (if not already registered on ProContract); (c) Search for tender opportunity '777_26' (via \"View Opportunities\" from the EastMidsTenders Portal); (d) Express an interest; (e) Download the tender documents (from the ProContract Activity summary screen).",
+                        "url": "https://www.eastmidstenders.org/"
+                    },
+                    {
+                        "id": "084772-2025",
+                        "documentType": "tenderNotice",
+                        "noticeType": "UK4",
+                        "description": "Tender notice on Find a Tender",
+                        "url": "https://www.find-tender.service.gov.uk/Notice/084772-2025",
+                        "datePublished": "2025-12-19T10:52:36Z",
+                        "format": "text/html"
+                    }
+                ]
+            },
+            "language": "en"
+        },
+        {
+            "id": "045059-2025",
+            "tag": [
+                "planning"
+            ],
+            "date": "2025-08-01T10:04:48+01:00",
+            "initiationType": "tender",
+            "ocid": "ocds-h6vhtk-051bce",
+            "parties": [
+                {
+                    "name": "Leicestershire County Council, trading as ESPO",
+                    "id": "GB-PPON-PYDD-1122-TCVN",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PYDD-1122-TCVN"
+                    },
+                    "address": {
+                        "streetAddress": "Barnsdale Way, Grove Park, Enderby",
+                        "locality": "Leicester",
+                        "postalCode": "LE19 1ES",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKF22"
+                    },
+                    "contactPoint": {
+                        "name": "Place and Environment Procurement Team",
+                        "email": "tenders@espo.org"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "url": "https://www.espo.org/",
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthoritySubCentralGovernment",
+                                "description": "Public authority - sub-central government"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-PPON-PYDD-1122-TCVN",
+                "name": "Leicestershire County Council, trading as ESPO"
+            },
+            "planning": {
+                "milestones": [
+                    {
+                        "id": "engagement",
+                        "type": "engagement",
+                        "description": "Suppliers are being engaged with to invite comments on:\na)\tthe scope of the framework renewal\nb)\tthe products to be included, plus the descriptions thereof\nc)\tchanges in the market\nd)\tcapacity to meet the framework requirements\ne)\tpotential risks in the market\nf)\tfeedback on our proposed procurement strategy\ng)\tany changes or developments in the market we need to be aware of\nEngagement is being undertaken via a Request for Information (RFI) Questionnaire that is available as a Public Message on the EastMidsTenders eProcurement Portal (www.eastmidstenders.org). Please refer to all instructions in the Public Messages, and any organisation that feels they can contribute should return the RFI Questionnaire via the Messaging facility on the eProcurement Portal by 17:00 (5pm) on 29 August 2025.\nSuppliers wishing to participate and access Public Messages MUST first register interest for 777_26 via the EastMidsTenders eProcurement Portal (please see below for further details).\nFor the purposes of this Preliminary market engagement (PME), please express your interest as follows:\n(a) Go to https://www.eastmidstenders.org/; (b) Register (if not already registered on ProContract); (c) Search for tender opportunity '777_26' (via \"View Opportunities\" from the EastMidsTenders Portal); d) Express an interest.\nPlease access the Messages area/section of the eProcurement Portal (ProContract / EastMidsTenders - Messages can be accessed via the Activity dashboard once an Expression of interest has been completed) for any further communications on this preliminary market engagement, including the RFI documentation.\nIn the case of any questions or clarifications relating to this PME, these should also be submitted to ESPO as a Message on the eProcurement Portal (again once an Expression of interest has been completed).\nSuppliers should note that this is a preliminary market engagement exercise (and NOT a competitive tender process at this stage). The participation of a supplier in this preliminary market engagement will not constitute any contractual agreement between the respondent and ESPO.\nIt is anticipated that Suppliers taking part in the preliminary market engagement will not be put at an unfair advantage when bidding for this framework. A supplier's participation, or lack of participation, shall not impact the ability of the supplier to participate in any resulting tender exercise. Suppliers should note that any interest indicated does not constitute a commitment to participate in any future tendering exercise.",
+                        "dueDate": "2025-09-05T23:59:59+01:00",
+                        "status": "scheduled"
+                    }
+                ],
+                "documents": [
+                    {
+                        "id": "045059-2025",
+                        "documentType": "marketEngagementNotice",
+                        "noticeType": "UK2",
+                        "description": "Preliminary market engagement notice on Find a Tender",
+                        "url": "https://www.find-tender.service.gov.uk/Notice/045059-2025",
+                        "datePublished": "2025-08-01T10:04:48+01:00",
+                        "format": "text/html"
+                    }
+                ]
+            },
+            "tender": {
+                "id": "777_26",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "777_26 Cleaning Materials and Janitorial Supplies",
+                "description": "This is for a Preliminary market engagement (PME) where the tender documentation is not yet available. However, interest (Expressions of interest) can be registered, and please refer to the Engagement Section for further details (including how to express an interest).\nESPO are conducting the preliminary market engagement with the intention of establishing a national framework for customers wishing to appoint a single supplier able to provide and deliver all of their requirements in relation to cleaning materials / equipment and janitorial supplies. \nFor further details on the Procurement Act, including registration on the Central Digital Platform, this can be found as follows:\nhttps://www.gov.uk/government/collections/information-and-guidance-for-suppliers\nOr otherwise, please refer to the ESPO Website as follows:\nhttps://www.espo.org/the-procurement-act-2023",
+                "items": [
+                    {
+                        "id": "1",
+                        "additionalClassifications": [
+                            {
+                                "scheme": "CPV",
+                                "id": "19640000",
+                                "description": "Polythene waste and refuse sacks and bags"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "33711900",
+                                "description": "Soap"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "33741300",
+                                "description": "Hand sanitizer"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "33760000",
+                                "description": "Toilet paper, handkerchiefs, hand towels and serviettes"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "39291000",
+                                "description": "Laundry supplies"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "39713100",
+                                "description": "Dishwashing machines"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "39713200",
+                                "description": "Clothes-washing and drying machines"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "39713410",
+                                "description": "Floor-cleaning machines"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "39713420",
+                                "description": "Floor polishers"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "39713430",
+                                "description": "Vacuum cleaners"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "39800000",
+                                "description": "Cleaning and polishing products"
+                            }
+                        ],
+                        "deliveryAddresses": [
+                            {
+                                "region": "UK",
+                                "country": "GB",
+                                "countryName": "United Kingdom"
+                            }
+                        ],
+                        "relatedLot": "1"
+                    }
+                ],
+                "mainProcurementCategory": "goods",
+                "aboveThreshold": true,
+                "techniques": {
+                    "hasFrameworkAgreement": true
+                },
+                "lots": [
+                    {
+                        "id": "1",
+                        "suitability": {
+                            "sme": true
+                        },
+                        "contractPeriod": {
+                            "startDate": "2026-02-01T00:00:00Z",
+                            "endDate": "2028-01-31T23:59:59Z",
+                            "maxExtentDate": "2030-01-31T23:59:59Z"
+                        },
+                        "hasRenewal": true,
+                        "status": "planned"
+                    }
+                ],
+                "communication": {
+                    "futureNoticeDate": "2025-09-19T23:59:59+01:00"
+                },
+                "status": "planned"
+            },
+            "language": "en"
+        },
+        {
+            "ocid": "ocds-h6vhtk-051bce",
+            "id": "024230-2025",
+            "tag": [
+                "planning"
+            ],
+            "date": "2025-05-21T16:11:02+01:00",
+            "initiationType": "tender",
+            "planning": {
+                "documents": [
+                    {
+                        "id": "024230-2025",
+                        "documentType": "plannedProcurementNotice",
+                        "noticeType": "UK1",
+                        "description": "Pipeline notice on Find a Tender",
+                        "url": "https://www.find-tender.service.gov.uk/Notice/024230-2025",
+                        "datePublished": "2025-05-21T16:11:02+01:00",
+                        "format": "text/html"
+                    }
+                ]
+            },
+            "parties": [
+                {
+                    "name": "Leicestershire County Council, trading as ESPO",
+                    "id": "GB-PPON-PYDD-1122-TCVN",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PYDD-1122-TCVN"
+                    },
+                    "address": {
+                        "streetAddress": "Barnsdale Way, Grove Park, Enderby",
+                        "locality": "Leicester",
+                        "postalCode": "LE19 1ES",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKF22"
+                    },
+                    "contactPoint": {
+                        "name": "Place and Environment Procurement Team",
+                        "email": "tenders@espo.org"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "url": "https://www.espo.org/",
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthoritySubCentralGovernment",
+                                "description": "Public authority - sub-central government"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-PPON-PYDD-1122-TCVN",
+                "name": "Leicestershire County Council, trading as ESPO"
+            },
+            "tender": {
+                "id": "777_26",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "777_26 Cleaning Materials & Janitorial Supplies",
+                "description": "Please note, this is a Pipeline notice only for ESPO contracts that are forecast to be re-procured or new procurement projects that are expected to be undertaken. The details captured are therefore only provided as an estimate, and no further information other than as captured can be provided at this time.\nFor all current ESPO opportunities, please visit https://www.eastmidstenders.org/.\nThis Pipeline notice is being published to alert the supplier market that ESPO expects to establish a Framework for the supply and delivery of cleaning materials and janitorial supplies to its customers directly (not via ESPO's warehouse) on a national basis e.g., for public sector, multi-location customers who require a single supplier to offer a one-stop shop for all of their cleaning material needs. This is estimated to begin in February 2026.\nThis will seek to replace the current version of this framework, 777_22, upon its expiry, the award details for which may be viewed as follows:\nhttps://www.find-tender.service.gov.uk/Notice/006188-2022 \nhttps://www.contractsfinder.service.gov.uk/notice/4711855c-8eb6-4127-970e-eb6ed2d3dee2\nFor further details on the Procurement Act, including registration on the Central Digital Platform, this can be found as follows:\nhttps://www.gov.uk/government/collections/information-and-guidance-for-suppliers\nOr otherwise, please refer to the ESPO Website as follows:\nhttps://www.espo.org/the-procurement-act-2023",
+                "items": [
+                    {
+                        "id": "1",
+                        "additionalClassifications": [
+                            {
+                                "scheme": "CPV",
+                                "id": "33711900",
+                                "description": "Soap"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "33741300",
+                                "description": "Hand sanitizer"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "33760000",
+                                "description": "Toilet paper, handkerchiefs, hand towels and serviettes"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "39291000",
+                                "description": "Laundry supplies"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "39800000",
+                                "description": "Cleaning and polishing products"
+                            }
+                        ],
+                        "deliveryAddresses": [
+                            {
+                                "region": "UK",
+                                "country": "GB",
+                                "countryName": "United Kingdom"
+                            }
+                        ],
+                        "relatedLot": "1"
+                    }
+                ],
+                "value": {
+                    "amountGross": 110000000,
+                    "currency": "GBP"
+                },
+                "mainProcurementCategory": "goods",
+                "techniques": {
+                    "hasFrameworkAgreement": true
+                },
+                "lots": [
+                    {
+                        "id": "1",
+                        "suitability": {
+                            "sme": true
+                        },
+                        "contractPeriod": {
+                            "startDate": "2026-02-01T00:00:00Z",
+                            "endDate": "2028-01-31T23:59:59Z",
+                            "maxExtentDate": "2030-01-31T23:59:59Z"
+                        },
+                        "hasRenewal": true,
+                        "status": "planned"
+                    }
+                ],
+                "communication": {
+                    "futureNoticeDate": "2025-10-01T23:59:59+01:00"
+                },
+                "status": "planned"
+            },
+            "language": "en"
+        }
+    ]
+}

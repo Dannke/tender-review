@@ -1,0 +1,22 @@
+{% load tender_ui %}
+<section class="changes panel" aria-labelledby="changes-title">
+  <div class="panel-heading">
+    <h2 id="changes-title">Что изменилось</h2>
+    <span class="muted">Europe/London</span>
+  </div>
+  {% if initial %}<p class="initial">Исходная редакция{% if card.mode == 'public' %} для этой карточки{% endif %}</p>{% endif %}
+  <div class="diff-head" aria-hidden="true"><span>Условие заказчика</span><span>Было</span><span></span><span>Действует сейчас</span></div>
+  {% for field in fields %}
+    <div class="diff-row {% if field.changed %}changed{% endif %}">
+      <div class="diff-label">{{ field.label }}{% if field.changed %} <span class="change-dot" aria-hidden="true"></span>{% endif %}</div>
+      <div class="previous"><span class="mobile-label">Было</span>{% if field.changed %}{{ field.old|moment }}{% else %}—{% endif %}</div>
+      <span class="diff-arrow" aria-hidden="true">→</span>
+      <div class="effective">
+        <span class="mobile-label">Действует сейчас</span>
+        <strong>{% if field.value %}{{ field.value|moment }}{% elif field.key == "questions" and not field.issue %}Источник не указал срок{% else %}Срок неизвестен{% endif %}</strong>
+        {% if field.release %}<small>из {% include "references.html" with references=field.release %}</small>{% endif %}
+      </div>
+      {% if field.issue %}<p class="field-warning"><strong>Требует проверки.</strong> {{ field.issue }}. {% if field.value %}Показано последнее известное значение.{% endif %}</p>{% endif %}
+    </div>
+  {% endfor %}
+</section>

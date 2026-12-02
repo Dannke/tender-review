@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}История · Перепроверка заявки{% endblock %}
+{% block body %}
+<nav class="crumb"><a href="{% url 'card' card.pk %}?as={{ actor }}">← К карточке</a></nav>
+<section class="history-section">
+  <h1>История карточки</h1>
+  <p>{{ card.current.details.title|default:card.ocid }}</p>
+  {% include "history_items.html" %}
+</section>
+{% endblock %}

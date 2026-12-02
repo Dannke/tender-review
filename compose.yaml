@@ -1,0 +1,28 @@
+name: tender-review
+
+services:
+  db:
+    image: postgres:16.11-bookworm
+    environment:
+      POSTGRES_DB: tender
+      POSTGRES_USER: tender
+      POSTGRES_PASSWORD: local-tender
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tender -d tender"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    volumes:
+      - tender_data:/var/lib/postgresql/data
+  web:
+    build: .
+    environment:
+      POSTGRES_HOST: db
+      POSTGRES_PASSWORD: local-tender
+    ports:
+      - "127.0.0.1:${TENDER_PORT:-8000}:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  tender_data:

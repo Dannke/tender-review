@@ -1,0 +1,279 @@
+{
+    "uri": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/084772-2025?limit=100&updatedTo=2026-12-02T11:12:36",
+    "version": "1.1",
+    "extensions": [
+        "https://standard.open-contracting.org/profiles/eu/latest/en/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_amendment_rationale_classifications_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_budget_breakdown_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_contract_completion_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_documentation_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_pagination_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_suitability_extension/master/extension.json",
+        "https://raw.githubusercontent.com/portaledcahn/ocds_Links_extension/main/extension.json",
+        "https://raw.githubusercontent.com/cabinetoffice/ocds_uk_extension/main/extension.json"
+    ],
+    "publishedDate": "2025-12-19T10:52:36Z",
+    "publisher": {
+        "name": "Cabinet Office",
+        "scheme": "GB-GOR",
+        "uid": "D2",
+        "uri": "https://www.gov.uk/government/organisations/cabinet-office"
+    },
+    "license": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "publicationPolicy": "https://www.gov.uk/government/publications/open-contracting",
+    "releases": [
+        {
+            "id": "084772-2025",
+            "tag": [
+                "tender"
+            ],
+            "date": "2025-12-19T10:52:36Z",
+            "initiationType": "tender",
+            "ocid": "ocds-h6vhtk-051bce",
+            "parties": [
+                {
+                    "name": "Leicestershire County Council, trading as ESPO",
+                    "id": "GB-PPON-PYDD-1122-TCVN",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PYDD-1122-TCVN"
+                    },
+                    "address": {
+                        "streetAddress": "Barnsdale Way, Grove Park, Enderby",
+                        "locality": "Leicester",
+                        "postalCode": "LE19 1ES",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKF22"
+                    },
+                    "contactPoint": {
+                        "name": "Place and Environment Procurement Team",
+                        "email": "tenders@espo.org"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "url": "https://www.espo.org/",
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthoritySubCentralGovernment",
+                                "description": "Public authority - sub-central government"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-PPON-PYDD-1122-TCVN",
+                "name": "Leicestershire County Council, trading as ESPO"
+            },
+            "tender": {
+                "id": "777_26",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "777_26 Cleaning Materials and Janitorial Supplies",
+                "description": "An ESPO national framework for the supply & direct delivery of cleaning materials and janitorial supplies to eligible customers, specifically those with bulk supply requirements.\nThe Framework is NOT divided into lots.\nPlease refer to the tender documents for further details - the closing date for submission of Tenders is 12:00 (12 noon) on 22 January 2026.\nTo tender (please proceed to step (e) if an expression of interest has already been completed):\n(a) Go to https://www.eastmidstenders.org/; (b) Register (if not already registered on ProContract); (c) Search for tender opportunity '777_26' (via \"View Opportunities\" from the EastMidsTenders Portal); (d) Express an interest; (e) Download the tender documents (from the ProContract Activity summary screen).\nAny questions or clarifications relating to this tender opportunity should be submitted to ESPO as a message on the eProcurement Portal, once an Expression of interest has been completed.",
+                "status": "active",
+                "items": [
+                    {
+                        "id": "1",
+                        "additionalClassifications": [
+                            {
+                                "scheme": "CPV",
+                                "id": "19640000",
+                                "description": "Polythene waste and refuse sacks and bags"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "33711900",
+                                "description": "Soap"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "33741300",
+                                "description": "Hand sanitizer"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "33760000",
+                                "description": "Toilet paper, handkerchiefs, hand towels and serviettes"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "39291000",
+                                "description": "Laundry supplies"
+                            },
+                            {
+                                "scheme": "CPV",
+                                "id": "39800000",
+                                "description": "Cleaning and polishing products"
+                            }
+                        ],
+                        "deliveryAddresses": [
+                            {
+                                "region": "UK",
+                                "country": "GB",
+                                "countryName": "United Kingdom"
+                            }
+                        ],
+                        "relatedLot": "1"
+                    }
+                ],
+                "value": {
+                    "amountGross": 125000000,
+                    "currency": "GBP"
+                },
+                "procurementMethod": "open",
+                "procurementMethodDetails": "Open procedure",
+                "mainProcurementCategory": "goods",
+                "aboveThreshold": true,
+                "coveredBy": [
+                    "GPA"
+                ],
+                "participationFees": [
+                    {
+                        "type": [
+                            "win"
+                        ],
+                        "relativeValue": {
+                            "proportion": 0.01,
+                            "monetaryValue": "award"
+                        },
+                        "description": "As a public body, ESPO have a statutory obligation to recover the costs incurred in the management of this Framework. This obligation is met by means of a Framework Fee which will be payable by the Suppliers to ESPO, and is calculated based on the invoiced value to the customer by the supplier. Framework fee payments will be invoiced quarterly and will be plus VAT at the prevailing rate.\nFor further details, please refer to the tender documents.",
+                        "id": "ocds-h6vhtk-051bce"
+                    }
+                ],
+                "techniques": {
+                    "hasFrameworkAgreement": true,
+                    "frameworkAgreement": {
+                        "method": "withAndWithoutReopeningCompetition",
+                        "type": "open",
+                        "buyerCategories": "As a Centralised procurement authority as defined in the Procurement Act 2023, the Framework is open for use by Public Bodies (defined at https://www.espo.org/amfile/file/download/file/9608/) that also fall into one of the following classifications of user throughout all administrative regions of the UK: Local Authorities; Educational Establishments (including Academies); Central Government Departments and Agencies; Police, Fire & Rescue and Coastguard Emergency Services; NHS and HSC Bodies, including Ambulance Services; Registered Charities; Registered Social Landlords; The Corporate Office of the House of Lords, The Corporate Officer of the House of Commons; or any public body established by or under the Scotland Act 1998 or any Act of the Scottish Parliament. Details on general classification of end user establishments and geographical areas are available at: https://www.espo.org/legal.",
+                        "description": "The Framework will be accessible via Call-off without competition, and Call-off with competition (Further Competitive Selection Process).\nPlease note that once this Framework is established, the right is reserved by the Customer when running a further competitive selection process, to invite the Suppliers to participate in an eAuction.\nPlease refer to the tender documents for any further details.\nESPO Trading Limited Second Framework:\nESPO has established a commercial trading company, ESPO Trading Limited, whose target clients are third sector organisations such as national and local charities, public sector mutual organisations and other organisations involved in the delivery of services to or for the public sector. The successful Supplier may be asked to enter into an additional separate framework agreement (the Second Framework) with ESPO Trading Limited on materially similar terms to that found in the tender pack to be entered into by ESPO itself.\nAny Second Framework agreement will be a purely commercial agreement and will, for the avoidance of doubt, not be governed by the Procurement Act 2023 or other public procurement legislation. ESPO Trading Limited may enter into the second framework agreement with the successful supplier and make it available to third sector clients who themselves are not required to follow the Procurement Act 2023 or other public procurement legislation. Accordingly, this is provided for tenderers information only.",
+                        "buyerLocationRestrictions": [
+                            {
+                                "gazetteer": {
+                                    "scheme": "GB-ITL",
+                                    "identifiers": [
+                                        "UK"
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                },
+                "submissionMethodDetails": "Refer to all instructions captured via https://www.eastmidstenders.org/.",
+                "submissionTerms": {
+                    "electronicSubmissionPolicy": "allowed",
+                    "languages": [
+                        "en"
+                    ]
+                },
+                "tenderPeriod": {
+                    "endDate": "2026-01-22T12:00:00Z"
+                },
+                "enquiryPeriod": {
+                    "endDate": "2026-01-15T17:00:00Z"
+                },
+                "awardPeriod": {
+                    "endDate": "2026-02-13T23:59:59Z"
+                },
+                "lots": [
+                    {
+                        "id": "1",
+                        "status": "active",
+                        "value": {
+                            "amountGross": 125000000,
+                            "currency": "GBP"
+                        },
+                        "awardCriteria": {
+                            "criteria": [
+                                {
+                                    "type": "price",
+                                    "name": "Price",
+                                    "numbers": [
+                                        {
+                                            "number": 50,
+                                            "weight": "percentageExact"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "quality",
+                                    "name": "Non-Price",
+                                    "numbers": [
+                                        {
+                                            "number": 50,
+                                            "weight": "percentageExact"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "selectionCriteria": {
+                            "criteria": [
+                                {
+                                    "type": "economic",
+                                    "description": "Refer to the tender documents for conditions of participation (note: the Procurement Specific Questionnaire including Conditions of Participation questions, is captured as a Question set in the eProcurement Portal, ProContract, and is completed online there once a response has been started)."
+                                },
+                                {
+                                    "type": "technical",
+                                    "description": "Refer to the tender documents for conditions of participation (note: the Procurement Specific Questionnaire including Conditions of Participation questions, is captured as a Question set in the eProcurement Portal, ProContract, and is completed online there once a response has been started)."
+                                }
+                            ]
+                        },
+                        "suitability": {
+                            "sme": true
+                        },
+                        "contractPeriod": {
+                            "startDate": "2026-02-27T00:00:00Z",
+                            "endDate": "2028-01-31T23:59:59Z",
+                            "maxExtentDate": "2030-01-31T23:59:59Z"
+                        },
+                        "hasRenewal": true,
+                        "renewal": {
+                            "description": "The framework agreement has the option to extend for up to a further 24 months (under normal circumstances this will either be completed in full or in 12-month periods and is subject to the performance of the framework).\nTotal estimated values captured in this notice include the option to extend the framework as noted above."
+                        }
+                    }
+                ],
+                "lotDetails": {
+                    "noLotsDivisionRationale": "It has been decided not to divide the framework into lots, its purpose being that customers will purchase all their cleaning product requirements in bulk, from a single supplier. Neither is it considered necessary to add regional sub-lots as:\na) products and prices tend not to vary from region to region;\nb) for these intended bulk orders, premarket engagement has shown that delivery throughout England (with the option to serve Wales, Scotland and Northern Ireland) is a viable option;\nc) ESPO also has a catalogue framework for provision of cleaning materials which is divided into lots & therefore offers an alternative opportunity to suppliers operating on a smaller scale or more localised basis."
+                },
+                "documents": [
+                    {
+                        "id": "conflictOfInterest",
+                        "documentType": "conflictOfInterest",
+                        "description": "Not published"
+                    },
+                    {
+                        "id": "L-1",
+                        "documentType": "technicalSpecifications",
+                        "description": "Please refer to the tender documents (see above for further details including summary instructions on how to access these).",
+                        "url": "https://www.eastmidstenders.org/"
+                    },
+                    {
+                        "id": "L-2",
+                        "documentType": "biddingDocuments",
+                        "description": "To tender (please proceed to step (e) if an expression of interest has already been completed):\n(a) Go to https://www.eastmidstenders.org/; (b) Register (if not already registered on ProContract); (c) Search for tender opportunity '777_26' (via \"View Opportunities\" from the EastMidsTenders Portal); (d) Express an interest; (e) Download the tender documents (from the ProContract Activity summary screen).",
+                        "url": "https://www.eastmidstenders.org/"
+                    },
+                    {
+                        "id": "084772-2025",
+                        "documentType": "tenderNotice",
+                        "noticeType": "UK4",
+                        "description": "Tender notice on Find a Tender",
+                        "url": "https://www.find-tender.service.gov.uk/Notice/084772-2025",
+                        "datePublished": "2025-12-19T10:52:36Z",
+                        "format": "text/html"
+                    }
+                ]
+            },
+            "language": "en"
+        }
+    ]
+}
